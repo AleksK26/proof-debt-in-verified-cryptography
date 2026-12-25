@@ -1,0 +1,26 @@
+{
+  "survivors_files": 17,
+  "justifications_total": 868,
+  "recorded_lean_survivors_matched": 124,
+  "recorded_lean_survivors_unmatched": 0,
+  "distinct_reason_shapes": 228,
+  "top10_shape_coverage_pct": 41.59,
+  "singleton_shapes": 129,
+  "undecided_count": 18,
+  "undecided_pct": 2.07,
+  "by_note": {
+    "000010-single-framework": 380,
+    "000007-verified-ml-dsa": 135,
+    "000222-security-games-against-vcvio": 99,
+    "000016-fast-hash-to-group-p384-p521": 57,
+    "000011-bitcoin-upgrade": 40,
+    "000006-faest": 38,
+    "000008-threshold-mpc-in-the-head": 36,
+    "000001-threshold-ml-dsa": 30,
+    "000012-pq-zcash": 25,
+    "000003-fast-mlkem-mldsa": 9,
+    "000004-fast-frodokem": 9,
+    "000013-pq-vrf": 7,
+    "000009-hash-based-ppss": 3
+  }
+}

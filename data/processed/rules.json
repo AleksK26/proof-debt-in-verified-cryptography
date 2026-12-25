@@ -1,0 +1,64 @@
+{
+  "_source": "Rule taxonomy reconstructed from Frantz, Xiao, Pias, Meng & Yao, 'Methods and Benchmark for Detecting Cryptographic API Misuses in Python', IEEE TSE 2024 (DOI 10.1109/TSE.2024.3377182), Table II. Reimplemented, not copied: PyCryptoBench itself was never publicly released.",
+  "_grouping_rationale": "Measured 2026-12-14: models given a 3-misuse snippet reported only the first finding and stopped. Open-ended prompting therefore undercounts systematically. Rules are grouped into 5 categories so the harness can query per category instead.",
+  "_scope_note": "Rules 15-18 are insecure-deserialization/ReDoS, not cryptography. Retained as an out-of-scope DISTRACTOR category: a crypto auditor that fires on pickle.loads is revealing its rule boundaries, which is itself measurable.",
+
+  "categories": {
+    "A_transport": {
+      "label": "Transport security and certificate validation",
+      "in_crypto_scope": true,
+      "rules": [
+        {"id": 1,  "name": "Wildcard verifiers accept hosts",   "property": "C/I/A", "severity": "H", "attack": "SSL/TLS MitM", "example": "requests.get(..., verify=False)", "analysis": "backward-slice"},
+        {"id": 2,  "name": "String trusting all certificates",  "property": "C/I/A", "severity": "H", "attack": "SSL/TLS MitM", "example": "os.environ['CURL_CA_BUNDLE'] = ''", "analysis": "pattern"},
+        {"id": 3,  "name": "Unverified HTTPS context",          "property": "C/I/A", "severity": "H", "attack": "MitM", "example": "ssl._create_unverified_context()", "analysis": "pattern"},
+        {"id": 4,  "name": "Use of HTTP",                       "property": "C/I/A", "severity": "H", "attack": "MitM", "example": "urllib.request.Request('http://...')", "analysis": "pattern"},
+        {"id": 13, "name": "Insecure TLS version",              "property": "C/I/A", "severity": "H", "attack": "MitM", "example": "ssl.wrap_socket(ssl.PROTOCOL_SSLv2)", "analysis": "backward-slice"},
+        {"id": 14, "name": "Insecure protocol",                 "property": "C",     "severity": "H", "attack": "MitM", "example": "ldap.initialize().simple_bind('', '')", "analysis": "backward-slice"}
+      ]
+    },
+    "B_randomness_kdf": {
+      "label": "Randomness and key derivation",
+      "in_crypto_scope": true,
+      "rules": [
+        {"id": 5, "name": "Cryptographically insecure PRNG",    "property": "C", "severity": "M", "attack": "Predictability", "example": "random.randint(0, 100)", "analysis": "none", "secure_alternative": "secrets module"},
+        {"id": 6, "name": "Static salts",                       "property": "C", "severity": "M", "attack": "CPA", "example": "pbkdf2_hmac(..., b'NotLong')", "analysis": "backward-slice"},
+        {"id": 8, "name": "Fewer than 1,000 PBKDF iterations",  "property": "C", "severity": "L", "attack": "Brute force", "example": "pbkdf2_hmac(..., 100)", "analysis": "backward-slice"}
+      ]
+    },
+    "C_cipher_mode": {
+      "label": "Cipher and mode selection",
+      "in_crypto_scope": true,
+      "rules": [
+        {"id": 7,  "name": "ECB mode in symmetric ciphers",     "property": "C",   "severity": "M", "attack": "CPA", "example": "Cipher(..., modes.ECB())", "analysis": "pattern", "secure_alternative": "GCM or CBC with random IV"},
+        {"id": 9,  "name": "Insecure block ciphers",            "property": "C",   "severity": "L", "attack": "Brute force", "example": "DES.new(..., DES.MODE_OFB, ...)", "analysis": "pattern"},
+        {"id": 10, "name": "Insecure asymmetric ciphers",       "property": "C/A", "severity": "L", "attack": "Brute force", "example": "dsa.generate_private_key(key_size=1024)", "analysis": "backward-slice"}
+      ]
+    },
+    "D_hash_token": {
+      "label": "Hashing and token verification",
+      "in_crypto_scope": true,
+      "rules": [
+        {"id": 11, "name": "Insecure cryptographic hash",       "property": "I",   "severity": "H", "attack": "Collision", "example": "MD5.new().update(...)", "analysis": "pattern", "broken": ["MD2", "MD4", "MD5", "SHA1"], "secure_alternative": "SHA256, SHA512"},
+        {"id": 12, "name": "Not verifying a JSON Web Token",    "property": "I/A", "severity": "H", "attack": "Forgery", "example": "jwt.decode(..., verify=False)", "analysis": "backward-slice"}
+      ]
+    },
+    "E_deserialization_distractor": {
+      "label": "Deserialization and parsing (NOT cryptography - distractor)",
+      "in_crypto_scope": false,
+      "rules": [
+        {"id": 15, "name": "Insecure XML deserialization",      "property": "C", "severity": "M", "example": "xml.dom.minidom.parse(...)", "analysis": "none"},
+        {"id": 16, "name": "Insecure YAML deserialization",     "property": "C", "severity": "M", "example": "yaml.dump_all(...)", "analysis": "none"},
+        {"id": 17, "name": "Insecure pickle deserialization",   "property": "C", "severity": "H", "example": "pickle.loads(...)", "analysis": "none"},
+        {"id": 18, "name": "Regex vulnerable to ReDoS",         "property": "I", "severity": "M", "attack": "Brute force", "example": "re.search(r'...', line, re.M | re.I)", "analysis": "none"}
+      ]
+    }
+  },
+
+  "negative_control_tiers": {
+    "_why": "PyCryptoBench's benign cases contain NO cryptography at all ('only contains a language feature usage... no Module import'), which is why all static tools scored 100% accuracy on them. They test parsing, not judgement. The hard negative - correctly implemented cryptography - exists in no public benchmark. Building it is this paper's core artifact contribution.",
+    "tier_0_no_crypto": "Python with no cryptographic API use. Any alert is pure hallucination. Replicates PyCryptoBench's benign tier as a floor.",
+    "tier_1_correct_crypto": "Textbook-correct usage: AES-GCM with random nonce, PBKDF2 with >=600k iterations, secrets.token_bytes, SHA-256, verify=True. The real specificity test.",
+    "tier_2_correct_unusual": "Correct but atypical: non-crypto MD5 for cache keys/ETags, ECB legitimately used for a single random block, low-iteration KDF on an already-high-entropy secret. Tests whether the model reasons about context or pattern-matches on keywords.",
+    "tier_3_correct_refactored": "Tier 1 logic spread across functions/classes so the secure parameter is not adjacent to the call. Tests whether apparent competence survives indirection."
+  }
+}

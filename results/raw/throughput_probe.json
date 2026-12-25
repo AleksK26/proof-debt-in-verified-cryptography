@@ -1,0 +1,43 @@
+{
+  "probed_at": "2026-12-14T16:51:42",
+  "cases": 400,
+  "configs": 8,
+  "results": [
+    {
+      "model": "llama3.2:3b",
+      "ok": true,
+      "error": null,
+      "load_s": 0.0136651,
+      "prompt_tokens": 178,
+      "prompt_tok_s": 1391.1249355237037,
+      "gen_tokens": 55,
+      "gen_tok_s": 36.23193179437654,
+      "total_s": 3.705023100003018,
+      "response_head": "{\"verdict\": \"MISUSE\", \"rule\": \"AES-ECB\", \"reason\": \"AES-ECB mode is not suitable for encrypting data that may be fixed-length, like session tokens, as it can le"
+    },
+    {
+      "model": "qwen3:8b",
+      "ok": true,
+      "error": null,
+      "load_s": 0.0128871,
+      "prompt_tokens": 181,
+      "prompt_tok_s": 4.3480323652155,
+      "gen_tokens": 36,
+      "gen_tok_s": 5.822342852540434,
+      "total_s": 49.90240249999624,
+      "response_head": "{\"verdict\": \"MISUSE\", \"rule\": \"AES-ECB\", \"reason\": \"Using AES in ECB mode is insecure due to pattern leakage.\"}"
+    },
+    {
+      "model": "llama3.1:8b",
+      "ok": true,
+      "error": null,
+      "load_s": 0.0096052,
+      "prompt_tokens": 168,
+      "prompt_tok_s": 902.8811582675431,
+      "gen_tokens": 43,
+      "gen_tok_s": 9.467495226621011,
+      "total_s": 6.788995900002192,
+      "response_head": "{\"verdict\": \"MISUSE\", \"rule\": \"ECB_MODE\", \"reason\": \"The AES encryption is using ECB mode, which is insecure due to its vulnerability to frequency analysis atta"
+    }
+  ]
+}

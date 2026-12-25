@@ -1,0 +1,13 @@
+# Upstream corpus: 3.4 GB, has its own history. Pinned by commit in PLAN.md.
+data/raw/crypto-notes/
+
+# Third-party papers: redistributing PDFs is not ours to do.
+data/raw/papers/
+
+# Personal documents - must never reach a public repo.
+notes/cv/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/

@@ -1,0 +1,229 @@
+shape_id,n_rows,n_notes,singleton,category,status,checkability,hedged,limit_mentioned,needs_ruling,coder,note_to_self,reason_shape,verbatim_example
+S001,88,1,,,,,,,,,,the proof does not go through: lean meets a limit while it compares the changed term,the proof does not go through: Lean meets a limit while it compares the changed term
+S002,51,1,,,,,,,,,,"it lies in a simulator or reduction, where a change can make a bound false but not weaker","it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+S003,50,1,,,,,,,,,,"the inverses enter only with a list of corrupt parties, which is empty here","the inverses enter only with a list of corrupt parties, which is empty here"
+S004,40,1,,,,,,,,,,"a weaker statement, which <DECL> refuses","a weaker statement, which claims.lock refuses"
+S005,32,1,,,,,,,,,,"same results: the further entry is not read, or is <NUM>","same results: the further entry is not read, or is 0"
+S006,26,1,,,,,,,,,,a default value for rounds that are not run: calls on a round read it only below n,a default value for rounds that are not run: calls on a round read it only below n
+S007,19,1,,,,,,,,,,"same results: τ <NUM>^<NUM> < γ₂, so the test on ct₀ never fails","same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+S008,19,1,,,,,,,,,,"the definition has to meet the laws of its type, and their proof fails","the definition has to meet the laws of its type, and their proof fails"
+S009,18,1,,,,,,,,,,undecided: the proof of <DECL> stops at a limit of lean,undecided: the proof of Bridge.program_bound stops at a limit of Lean
+S010,18,1,,,,,,,,,,same results at this set: each γ other than that of ml-dsa-<NUM> selects the rounding of ml-dsa-<NUM> and -<NUM>,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+S011,17,1,,,,,,,,,,a default value for records that no map reads,a default value for records that no map reads
+S012,14,1,,,,,,,,,,not accepted: the index has no proof of its bound,not accepted: the index has no proof of its bound
+S013,14,1,,,,,,,,,,"the source has no presignature, so none is drawn","the source has no presignature, so none is drawn"
+S014,14,1,,,,,,,,,,the pieces read of this sharing only which rows a party holds,the pieces read of this sharing only which rows a party holds
+S015,12,1,,,,,,,,,,weakens the statement itself; <DECL> refuses the change,weakens the statement itself; claims.lock refuses the change
+S016,12,1,,,,,,,,,,the weights do not depend on the inverses,the weights do not depend on the inverses
+S017,11,1,,,,,,,,,,"the statement itself says less and stays true, so its constants and ranges rest on reading","the statement itself says less and stays true, so its constants and ranges rest on reading"
+S018,11,1,,,,,,,,,,the same exponent for p ≡ <NUM> mod <NUM>,the same exponent for p ≡ 3 mod 4
+S019,10,1,,,,,,,,,,same bit length,same bit length
+S020,10,1,,,,,,,,,,"the real layer reads the inverses only in the dealing, for the empty list","the real layer reads the inverses only in the dealing, for the empty list"
+S021,10,1,,,,,,,,,,a stronger statement,a stronger statement
+S022,8,1,,,,,,,,,,"the new name is not bound here, so the change renames a variable","the new name is not bound here, so the change renames a variable"
+S023,7,1,,,,,,,,,,the call fixes the types of the variables; without it lean does not finish reading the text,the call fixes the types of the variables; without it Lean does not finish reading the text
+S024,7,1,,,,,,,,,,"a check itself says less, and nothing pins it","a check itself says less, and nothing pins it"
+S025,6,1,,,,,,,,,,"allows more runs, and the theorems hold for them too","allows more runs, and the theorems hold for them too"
+S026,6,1,,,,,,,,,,also true: the numbers leave room; <DECL> refuses the change,also true: the numbers leave room; claims.lock refuses the change
+S027,6,1,,,,,,,,,,a field that the program does not read; the statements take key and signer from fdh,a field that the program does not read; the statements take key and signer from fdh
+S028,6,1,,,,,,,,,,"another statement about these numbers, which also holds","another statement about these numbers, which also holds"
+S029,5,1,,,,,,,,,,"another tree, for which the theorems hold too; where the printed c changes, the stage generated refuses it","another tree, for which the theorems hold too; where the printed C changes, the stage generated refuses it"
+S030,5,1,,,,,,,,,,"a precondition, which the program never evaluates; the proofs in h_msg and fits_signed fix it","a precondition, which the program never evaluates; the proofs in H_msg and fits_signed fix it"
+S031,5,1,,,,,,,,,,"a wider type, whose further values the program never makes; the proofs fix the width","a wider type, whose further values the program never makes; the proofs fix the width"
+S032,5,1,,,,,,,,,,the test program names the width and no longer compiles,the test program names the width and no longer compiles
+S033,4,1,,,,,,,,,,same results: the default is never read,same results: the default is never read
+S034,4,1,,,,,,,,,,not accepted: sigencode has no proof of its ranges,not accepted: sigEncode has no proof of its ranges
+S035,4,1,,,,,,,,,,the simulator does not read the allowed corrupt sets,the simulator does not read the allowed corrupt sets
+S036,4,1,,,,,,,,,,the system takes the length of the macs and the cap from its arguments; the premise serves to say that the layer has macs,the system takes the length of the MACs and the cap from its arguments; the premise serves to say that the layer has MACs
+S037,4,1,,,,,,,,,,covered does not read this field of the call,Covered does not read this field of the call
+S038,4,1,,,,,,,,,,"this layer takes no openings, and the pieces read of this sharing only which rows a party holds","this layer takes no openings, and the pieces read of this sharing only which rows a party holds"
+S039,4,1,,,,,,,,,,"the cap enters only the first state of the capped parties, which is not used","the cap enters only the first state of the capped parties, which is not used"
+S040,4,1,,,,,,,,,,"degree, rows and list of corrupt members of this sharing are the same for all committee numbers","degree, rows and list of corrupt members of this sharing are the same for all committee numbers"
+S041,4,1,,,,,,,,,,"only at indices of <NUM>^<NUM> or more, which no tree of <DECL> reaches; shrincs_signer fixes the value","only at indices of 2^64 or more, which no tree of shrincs.py reaches; shrincs_signer fixes the value"
+S042,4,1,,,,,,,,,,"the same function: hgrind reads the counter modulo <NUM>^<NUM>, so the first that passes is below <NUM>^<NUM>","the same function: hGrind reads the counter modulo 2^16, so the first that passes is below 2^16"
+S043,4,1,,,,,,,,,,the same function: only the low <NUM> bits are kept,the same function: only the low 9 bits are kept
+S044,4,1,,,,,,,,,,"limit: the proof applies one lemma, whose hypothesis no longer fits, and lean runs out of steps while it compares the two","limit: the proof applies one lemma, whose hypothesis no longer fits, and Lean runs out of steps while it compares the two"
+S045,4,1,,,,,,,,,,another number of tries; lean refuses the proof at a limit,another number of tries; Lean refuses the proof at a limit
+S046,3,1,,,,,,,,,,"weakens a theorem in its own text, which <DECL> refuses","weakens a theorem in its own text, which claims.lock refuses"
+S047,3,1,,,,,,,,,,"another content of a new object: the claims api and hashing would be false for the code, not weaker","another content of a new object: the claims api and hashing would be false for the code, not weaker"
+S048,3,1,,,,,,,,,,the stronger statement appears to be true as well,the stronger statement appears to be true as well
+S049,3,1,,,,,,,,,,another bound on attempts; refused by the proof of <DECL>,another bound on attempts; refused by the proof of Bridge.bounded
+S050,3,1,,,,,,,,,,same number of chunks for the lengths that ml-dsa asks for,same number of chunks for the lengths that ML-DSA asks for
+S051,3,1,,,,,,,,,,same quotient,same quotient
+S052,3,1,,,,,,,,,,drops a clause of the statement itself; <DECL> refuses the change,drops a clause of the statement itself; claims.lock refuses the change
+S053,3,1,,,,,,,,,,the field cor is not read; the layers with adaptive corruptions take the corrupt set of the moment,the field cor is not read; the layers with adaptive corruptions take the corrupt set of the moment
+S054,3,1,,,,,,,,,,"the cap enters only the field adv of host, which is replaced here","the cap enters only the field adv of host, which is replaced here"
+S055,3,1,,,,,,,,,,the allowed sets of these parameters are not read here,the allowed sets of these parameters are not read here
+S056,3,1,,,,,,,,,,the map of this class does not read the key record,the map of this class does not read the key record
+S057,3,1,,,,,,,,,,p and p' have the same corrupt parties,P and P' have the same corrupt parties
+S058,3,1,,,,,,,,,,any rank that grows along the hashes gives the same values,any rank that grows along the hashes gives the same values
+S059,3,1,,,,,,,,,,untested: no vector reads the upper eight words; g2_eq_fast fails,untested: no vector reads the upper eight words; g2_eq_fast fails
+S060,3,1,,,,,,,,,,"the same values: then d = <NUM> at s = <NUM>, where good is true, is_square(<NUM>) is true and <NUM>/r is not used","the same values: then D = 0 at s = 0, where good is true, IS_SQUARE(0) is true and 1/r is not used"
+S061,3,1,,,,,,,,,,"a weaker statement, which follows from the stated one","a weaker statement, which follows from the stated one"
+S062,3,1,,,,,,,,,,"the simulator makes no classical call, so their weight does not count","the simulator makes no classical call, so their weight does not count"
+S063,2,1,,,,,,,,,,"a stronger statement, which also holds","a stronger statement, which also holds"
+S064,2,1,,,,,,,,,,"one more stream, which counts only if it runs out; refused by the proofs of the bridge","one more stream, which counts only if it runs out; refused by the proofs of the bridge"
+S065,2,1,,,,,,,,,,same results: further chunks are not read,same results: further chunks are not read
+S066,2,1,,,,,,,,,,same results: one more byte is no triple,same results: one more byte is no triple
+S067,2,1,,,,,,,,,,"other names for objects; where the printed c changes, the stage generated refuses it","other names for objects; where the printed C changes, the stage generated refuses it"
+S068,2,1,,,,,,,,,,changes the text and no tree's meaning; the stage generated refuses the changed c,changes the text and no tree's meaning; the stage generated refuses the changed C
+S069,2,1,,,,,,,,,,"a weaker test of names, on which no semantics depends; printednames and <DECL> check the names of the program","a weaker test of names, on which no semantics depends; printedNames and parse.py check the names of the program"
+S070,2,1,,,,,,,,,,"another statement, which <DECL> refuses; the proof of meandelta meets a limit","another statement, which claims.lock refuses; the proof of meanDelta meets a limit"
+S071,2,1,,,,,,,,,,"another statement, which <DECL> refuses; the proof meets a limit","another statement, which claims.lock refuses; the proof meets a limit"
+S072,2,1,,,,,,,,,,"the proof of compactidealbound does not go through, but lean stops at its limit of steps or depth; <DECL> refuses the change","the proof of compactIdealBound does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+S073,2,1,,,,,,,,,,also true: the degree is at least r + <NUM>; <DECL> refuses the change,also true: the degree is at least r + 2; claims.lock refuses the change
+S074,2,1,,,,,,,,,,"the proof of selcallsrandom does not go through, but lean stops at its limit of steps or depth; <DECL> refuses the change","the proof of selCallsRandom does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+S075,2,1,,,,,,,,,,"the proof of toypublic does not go through, but lean stops at its limit of steps or depth; <DECL> refuses the change","the proof of toyPublic does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+S076,2,1,,,,,,,,,,"the further term is the pair value of the server with itself, which is <NUM>","the further term is the pair value of the server with itself, which is 0"
+S077,2,1,,,,,,,,,,"the simulator asks for an output only after all honest members of an allowed set approved, and each allowed set of a valid configuration has an honest member","the simulator asks for an output only after all honest members of an allowed set approved, and each allowed set of a valid configuration has an honest member"
+S078,2,1,,,,,,,,,,"no valid configuration meets the changed premise, since f < t","no valid configuration meets the changed premise, since f < T"
+S079,2,1,,,,,,,,,,the field born does not depend on the number of slots,the field born does not depend on the number of slots
+S080,2,1,,,,,,,,,,the corrupt set does not depend on the threshold,the corrupt set does not depend on the threshold
+S081,2,1,,,,,,,,,,"the first case takes record <NUM>, so both patterns match the same records","the first case takes record 0, so both patterns match the same records"
+S082,2,1,,,,,,,,,,the box answers allow with a bit,the box answers allow with a bit
+S083,2,1,,,,,,,,,,"honest calls do not read the counter, and it is dropped","honest calls do not read the counter, and it is dropped"
+S084,2,1,,,,,,,,,,a = b in this case,a = b in this case
+S085,2,1,,,,,,,,,,the same function: <NUM> bits take eight bytes too,the same function: 63 bits take eight bytes too
+S086,2,1,,,,,,,,,,"only for a tree with a leaf or a node where none can stand, which <DECL> never builds; shrincs_signer fixes the value","only for a tree with a leaf or a node where none can stand, which shrincs.py never builds; shrincs_signer fixes the value"
+S087,2,1,,,,,,,,,,the same function: the roots do not depend on the second seed,the same function: the roots do not depend on the second seed
+S088,2,1,,,,,,,,,,"only for a stateful signature without a counter, which the verifier refuses and the signer never makes","only for a stateful signature without a counter, which the verifier refuses and the signer never makes"
+S089,2,1,,,,,,,,,,"limit: the constant has another width, and lean runs out of time on the list","limit: the constant has another width, and Lean runs out of time on the list"
+S090,2,1,,,,,,,,,,equivalent on files below <NUM>^<NUM> chunks: the number bounds the height of the tree,equivalent on files below 2^53 chunks: the number bounds the height of the tree
+S091,2,1,,,,,,,,,,"more bytes are read, and those past the first cap bits are cut off","more bytes are read, and those past the first cap bits are cut off"
+S092,2,1,,,,,,,,,,"lean meets a limit in the old proof, which is thus neither accepted nor refused","Lean meets a limit in the old proof, which is thus neither accepted nor refused"
+S093,2,1,,,,,,,,,,"the same values: <NUM> is a square for p ≡ <NUM> mod <NUM>, and <NUM>/d is not used at r = <NUM>","the same values: 2 is a square for p ≡ 7 mod 8, and 1/D is not used at r = 0"
+S094,2,1,,,,,,,,,,"the same values: the substitute enters d as a square, and <NUM>/r is not used at r = <NUM>","the same values: the substitute enters D as a square, and 1/r is not used at r = 0"
+S095,2,1,,,,,,,,,,the same values: this coordinate of the default is not read,the same values: this coordinate of the default is not read
+S096,2,1,,,,,,,,,,one half is read twice; lean refuses the proof at a limit,one half is read twice; Lean refuses the proof at a limit
+S097,2,1,,,,,,,,,,another order of the results; lean refuses the proof at a limit,another order of the results; Lean refuses the proof at a limit
+S098,2,1,,,,,,,,,,another number of tries; lean refuses the witness base_points_521 at a limit,another number of tries; Lean refuses the witness base_points_521 at a limit
+S099,2,1,,,,,,,,,,another number of tries; the module does not end within the limits,another number of tries; the module does not end within the limits
+S100,1,1,YES,,,,,,,,,"loosens a term that others outweigh, and the sums of the small terms keep their figures","loosens a term that others outweigh, and the sums of the small terms keep their figures"
+S101,1,1,YES,,,,,,,,,"one byte less of the counters is read, so the claim is stronger","one byte less of the counters is read, so the claim is stronger"
+S102,1,1,YES,,,,,,,,,equivalent: every rate is above <NUM>,equivalent: every rate is above 1
+S103,1,1,YES,,,,,,,,,"the claims on c functions read the parameters and the status of a signature, and not the architecture","the claims on C functions read the parameters and the status of a signature, and not the architecture"
+S104,1,1,YES,,,,,,,,,"the contracts apply fit to strings of the full length, so the default is not read","the contracts apply fit to strings of the full length, so the default is not read"
+S105,1,1,YES,,,,,,,,,"a premise that more pages meet, so the claim is stronger","a premise that more pages meet, so the claim is stronger"
+S106,1,1,YES,,,,,,,,,another size of the buffer: a proof about the ml-dsa functions fails (<DECL>),another size of the buffer: a proof about the ML-DSA functions fails (PQ.Dsa.Build.ran)
+S107,1,1,YES,,,,,,,,,"the index is that of a lane, so the default is not taken","the index is that of a lane, so the default is not taken"
+S108,1,1,YES,,,,,,,,,"the proof is refused at the limit of depth, while lean compares two lists of bytes","the proof is refused at the limit of depth, while Lean compares two lists of bytes"
+S109,1,1,YES,,,,,,,,,the signer does not read the top coefficient,the signer does not read the top coefficient
+S110,1,1,YES,,,,,,,,,under the hypothesis on the calls both worlds have the same distribution,under the hypothesis on the calls both worlds have the same distribution
+S111,1,1,YES,,,,,,,,,the larger value still gives the figures,the larger value still gives the figures
+S112,1,1,YES,,,,,,,,,the new term can be taken as zero,the new term can be taken as zero
+S113,1,1,YES,,,,,,,,,the premise only says for which sets the assumed values are meant,the premise only says for which sets the assumed values are meant
+S114,1,1,YES,,,,,,,,,"running time is not modelled, and the result of the search is not used","running time is not modelled, and the result of the search is not used"
+S115,1,1,YES,,,,,,,,,"the default is never read, by <DECL>","the default is never read, by Equivalent.hidden_leaf_exists"
+S116,1,1,YES,,,,,,,,,the stronger statement is true as well,the stronger statement is true as well
+S117,1,1,YES,,,,,,,,,any constant in the hidden places gives the same condition,any constant in the hidden places gives the same condition
+S118,1,1,YES,,,,,,,,,"the extra bits are cut off, by <DECL>","the extra bits are cut off, by Equivalent.more_key_bits"
+S119,1,1,YES,,,,,,,,,"a larger count gives weaker bounds, which appear to hold as well","a larger count gives weaker bounds, which appear to hold as well"
+S120,1,1,YES,,,,,,,,,the default is never read,the default is never read
+S121,1,1,YES,,,,,,,,,a larger term gives a weaker true bound with the same figures,a larger term gives a weaker true bound with the same figures
+S122,1,1,YES,,,,,,,,,"the statement holds for every bit of the first value, by <DECL>","the statement holds for every bit of the first value, by Equivalent.deutsch_any_bit"
+S123,1,1,YES,,,,,,,,,subtraction of natural numbers makes the new case equal to a batch of the first step,subtraction of natural numbers makes the new case equal to a batch of the first step
+S124,1,1,YES,,,,,,,,,the other direction follows for the environment that negates its guess,the other direction follows for the environment that negates its guess
+S125,1,1,YES,,,,,,,,,"the default stands for a party that has not joined, and every proof holds with another value","the default stands for a party that has not joined, and every proof holds with another value"
+S126,1,1,YES,,,,,,,,,"more brackets, same meaning","more brackets, same meaning"
+S127,1,1,YES,,,,,,,,,another tree; the proof that it computes the expression meets a limit,another tree; the proof that it computes the expression meets a limit
+S128,1,1,YES,,,,,,,,,"one round fewer, for which the bound holds too; <DECL> refuses it","one round fewer, for which the bound holds too; counts.txt refuses it"
+S129,1,1,YES,,,,,,,,,another attempt than the signer shows; the proof of leakyshows meets a limit,another attempt than the signer shows; the proof of leakyShows meets a limit
+S130,1,1,YES,,,,,,,,,"the proof of idealboundkinds does not go through, but lean stops at its limit of steps or depth; <DECL> refuses the change","the proof of idealBoundKinds does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+S131,1,1,YES,,,,,,,,,the same value: the divisor is <NUM> or <NUM>,the same value: the divisor is 8 or 16
+S132,1,1,YES,,,,,,,,,"the proof of preboundfast does not go through, but lean stops at its limit of steps or depth; <DECL> refuses the change","the proof of preBoundFast does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+S133,1,1,YES,,,,,,,,,the premise can no longer hold; <DECL> refuses the change,the premise can no longer hold; claims.lock refuses the change
+S134,1,1,YES,,,,,,,,,"the proof of ex_simsession does not go through, but lean stops at its limit of steps or depth; <DECL> refuses the change","the proof of ex_simSession does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+S135,1,1,YES,,,,,,,,,"the proof of prfreductions does not go through, but lean stops at its limit of steps or depth; <DECL> refuses the change","the proof of prfReductions does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+S136,1,1,YES,,,,,,,,,"the proof of signs does not go through, but lean stops at its limit of steps or depth; <DECL> refuses the change","the proof of signs does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+S137,1,1,YES,,,,,,,,,"the first part of a history is the observed value, which does not depend on the number of queries","the first part of a history is the observed value, which does not depend on the number of queries"
+S138,1,1,YES,,,,,,,,,"the row was chosen for a first entry that is not <NUM>, so it is not empty","the row was chosen for a first entry that is not 0, so it is not empty"
+S139,1,1,YES,,,,,,,,,"adv reads the cap only for deliveries, which are answered above","adv reads the cap only for deliveries, which are answered above"
+S140,1,1,YES,,,,,,,,,"for m ≥ g only the first g coefficients are read; for m < g the degree falls, which can make a claim false but not weaker","for m ≥ g only the first g coefficients are read; for m < g the degree falls, which can make a claim false but not weaker"
+S141,1,1,YES,,,,,,,,,the honest interface of exec does not read the policy,the honest interface of exec does not read the policy
+S142,1,1,YES,,,,,,,,,the order of the list does not matter,the order of the list does not matter
+S143,1,1,YES,,,,,,,,,v equals w,V equals W
+S144,1,1,YES,,,,,,,,,"the parties ask this layer for sums only, so the sets for openings are not read","the parties ask this layer for sums only, so the sets for openings are not read"
+S145,1,1,YES,,,,,,,,,"all parties are in one committee and the degree is the same for each, so its number does not matter","all parties are in one committee and the degree is the same for each, so its number does not matter"
+S146,1,1,YES,,,,,,,,,"the simulator for sums reads cor and adm of these parameters, not the sets for verified openings","the simulator for sums reads cor and adm of these parameters, not the sets for verified openings"
+S147,1,1,YES,,,,,,,,,"the layer for conditional sums reads cor and adm of these parameters, not the sets for verified openings","the layer for conditional sums reads cor and adm of these parameters, not the sets for verified openings"
+S148,1,1,YES,,,,,,,,,"renames a constructor, which offs names","renames a constructor, which offs names"
+S149,1,1,YES,,,,,,,,,"a signer that has accepted a list refuses every further list, whatever it holds","a signer that has accepted a list refuses every further list, whatever it holds"
+S150,1,1,YES,,,,,,,,,the commitments answer a test of labels or values with a bit,the commitments answer a test of labels or values with a bit
+S151,1,1,YES,,,,,,,,,"a signer opens only after it accepted a list, so the default list is not read","a signer opens only after it accepted a list, so the default list is not read"
+S152,1,1,YES,,,,,,,,,"the party is a member of the set, so its own factor replaces the start value","the party is a member of the set, so its own factor replaces the start value"
+S153,1,1,YES,,,,,,,,,"inv enters only the sharing of <NUM>, whose coefficients are <NUM> for the empty list, and the dealer does not read it","inv enters only the sharing of 1, whose coefficients are 0 for the empty list, and the dealer does not read it"
+S154,1,1,YES,,,,,,,,,"x and x0 are bound in another way, and both stay arbitrary","x and x0 are bound in another way, and both stay arbitrary"
+S155,1,1,YES,,,,,,,,,"a stronger statement, false for an allowed set with no honest member; the claims that conclude onstd refuse it","a stronger statement, false for an allowed set with no honest member; the claims that conclude OnStd refuse it"
+S156,1,1,YES,,,,,,,,,"a weaker statement, which <DECL> refuses; an adversary can leave out the approvals of an input that not all honest members approve","a weaker statement, which claims.lock refuses; an adversary can leave out the approvals of an input that not all honest members approve"
+S157,1,1,YES,,,,,,,,,a default for lists of other lengths; sessions of these classes open one or two values,a default for lists of other lengths; sessions of these classes open one or two values
+S158,1,1,YES,,,,,,,,,form does not read its first value,form does not read its first value
+S159,1,1,YES,,,,,,,,,"the test is applied to the public data of record <NUM>, which are a key","the test is applied to the public data of record 0, which are a key"
+S160,1,1,YES,,,,,,,,,up does not read its first argument at records other than <NUM>,up does not read its first argument at records other than 0
+S161,1,1,YES,,,,,,,,,the public key does not depend on the default value,the public key does not depend on the default value
+S162,1,1,YES,,,,,,,,,"only linear maps are opened, and one that does not read record <NUM> gives <NUM> here","only linear maps are opened, and one that does not read record 0 gives 0 here"
+S163,1,1,YES,,,,,,,,,the simulator does not read the input,the simulator does not read the input
+S164,1,1,YES,,,,,,,,,"a session waits under the name of its own input: on a one-time slot the name ignores the input, and on a reusable slot m' = m","a session waits under the name of its own input: on a one-time slot the name ignores the input, and on a reusable slot m' = m"
+S165,1,1,YES,,,,,,,,,"a default for a set with no honest member, which the statements on delivery exclude","a default for a set with no honest member, which the statements on delivery exclude"
+S166,1,1,YES,,,,,,,,,the code does not depend on the inverses,the code does not depend on the inverses
+S167,1,1,YES,,,,,,,,,"the source has m + <NUM> records, and a request for another one fails when the records are read","the source has m + 1 records, and a request for another one fails when the records are read"
+S168,1,1,YES,,,,,,,,,"only honest parties leave tags, so a corrupt party has posted nothing","only honest parties leave tags, so a corrupt party has posted nothing"
+S169,1,1,YES,,,,,,,,,the first counter is always admissible,the first counter is always admissible
+S170,1,1,YES,,,,,,,,,"every slot is published, so a party holds it only with its opened value and the default is not read","every slot is published, so a party holds it only with its opened value and the default is not read"
+S171,1,1,YES,,,,,,,,,w = w' in this case,W = W' in this case
+S172,1,1,YES,,,,,,,,,"the first case takes <NUM>, so the function is the same","the first case takes 0, so the function is the same"
+S173,1,1,YES,,,,,,,,,"the dealer reads the rows and the matrix of the sharing, not the inverses","the dealer reads the rows and the matrix of the sharing, not the inverses"
+S174,1,1,YES,,,,,,,,,"the parties read of this sharing only which rows they hold, which does not depend on the inverses","the parties read of this sharing only which rows they hold, which does not depend on the inverses"
+S175,1,1,YES,,,,,,,,,"the parties read of this sharing only which rows they hold, which does not depend on the points","the parties read of this sharing only which rows they hold, which does not depend on the points"
+S176,1,1,YES,,,,,,,,,the field born does not depend on the number of records,the field born does not depend on the number of records
+S177,1,1,YES,,,,,,,,,"locp reads of this sharing only which rows a party holds, which does not depend on the inverses","locP reads of this sharing only which rows a party holds, which does not depend on the inverses"
+S178,1,1,YES,,,,,,,,,"locp reads of this sharing only which rows a party holds, which does not depend on the points","locP reads of this sharing only which rows a party holds, which does not depend on the points"
+S179,1,1,YES,,,,,,,,,"it lies in a simulator or reduction, where a change can make a bound false but not weaker; in master_at it builds the distinguisher of a premise, which is again a reduction","it lies in a simulator or reduction, where a change can make a bound false but not weaker; in master_at it builds the distinguisher of a premise, which is again a reduction"
+S180,1,1,YES,,,,,,,,,"only if <NUM>^<NUM> counters fail, which has probability below <NUM>^-<NUM>; gives_up refuses it","only if 2^15 counters fail, which has probability below 2^-700; gives_up refuses it"
+S181,1,1,YES,,,,,,,,,"the nodes promise less, so the claims cover more runs, and the proofs still hold","the nodes promise less, so the claims cover more runs, and the proofs still hold"
+S182,1,1,YES,,,,,,,,,equivalent: the result is cut to <NUM> bytes,equivalent: the result is cut to 47 bytes
+S183,1,1,YES,,,,,,,,,equivalent on messages below <NUM>^<NUM> chunks: the number bounds the height of the tree,equivalent on messages below 2^32 chunks: the number bounds the height of the tree
+S184,1,1,YES,,,,,,,,,"a free choice of the analysis, which the bound does not mention; the row is certified with the other value too","a free choice of the analysis, which the bound does not mention; the row is certified with the other value too"
+S185,1,1,YES,,,,,,,,,equivalent: the added byte lies above the <NUM> bits of a lane,equivalent: the added byte lies above the 64 bits of a lane
+S186,1,1,YES,,,,,,,,,equivalent: bit <NUM> is <NUM>,equivalent: bit 128 is 0
+S187,1,1,YES,,,,,,,,,equivalent: both widths give lanes of <NUM> bits,equivalent: both widths give lanes of 64 bits
+S188,1,1,YES,,,,,,,,,equivalent: the added bit lies above the <NUM> bits of a lane,equivalent: the added bit lies above the 64 bits of a lane
+S189,1,1,YES,,,,,,,,,equivalent: the index is below <NUM>,equivalent: the index is below 25
+S190,1,1,YES,,,,,,,,,"limit: the vector needs <NUM>,<NUM> calls of the permutation, and its run does not end in time; xof_bit fails","limit: the vector needs 39,305 calls of the permutation, and its run does not end in time; xof_bit fails"
+S191,1,1,YES,,,,,,,,,equivalent: the added bit lies above the <NUM> bits of a word,equivalent: the added bit lies above the 64 bits of a word
+S192,1,1,YES,,,,,,,,,equivalent unless the list is empty; symi_ok fails,equivalent unless the list is empty; symI_ok fails
+S193,1,1,YES,,,,,,,,,equivalent: the default is not read,equivalent: the default is not read
+S194,1,1,YES,,,,,,,,,"equivalent on the lengths at which the function is blake3, <NUM> to <NUM> and <NUM> to <NUM> words","equivalent on the lengths at which the function is BLAKE3, 9 to 16 and 129 to 256 words"
+S195,1,1,YES,,,,,,,,,"equivalent: <NUM> gives the byte <NUM>, which is no separator","equivalent: 256 gives the byte 0, which is no separator"
+S196,1,1,YES,,,,,,,,,leaves out only the end point εs = <NUM>,leaves out only the end point εs = 0
+S197,1,1,YES,,,,,,,,,the marked calls are the same for both values,the marked calls are the same for both values
+S198,1,1,YES,,,,,,,,,"the lanes of machine words meet the law at every amount of rotation, and the permutation rotates by less than <NUM>","the lanes of machine words meet the law at every amount of rotation, and the permutation rotates by less than 64"
+S199,1,1,YES,,,,,,,,,"only this condition names the curve, so valid loses that argument and its witnesses are no longer well formed","only this condition names the curve, so Valid loses that argument and its witnesses are no longer well formed"
+S200,1,1,YES,,,,,,,,,"<DECL> has this change as ""affine: another x"", with a proof that a witness becomes false","mutants.txt has this change as ""affine: another x"", with a proof that a witness becomes false"
+S201,1,1,YES,,,,,,,,,"<DECL> has this change as ""affine: x suffices"", with a proof that a witness becomes false","mutants.txt has this change as ""affine: x suffices"", with a proof that a witness becomes false"
+S202,1,1,YES,,,,,,,,,"<DECL> has this change as ""affine: the output is not read"", with a proof that a witness becomes false","mutants.txt has this change as ""affine: the output is not read"", with a proof that a witness becomes false"
+S203,1,1,YES,,,,,,,,,"<DECL> has this change as ""fit: the other routines"", with a proof that a witness becomes false","mutants.txt has this change as ""Fit: the other routines"", with a proof that a witness becomes false"
+S204,1,1,YES,,,,,,,,,"<DECL> has this change as ""fit: the other routines of the runs"", with a proof that a witness becomes false","mutants.txt has this change as ""Fit: the other routines of the runs"", with a proof that a witness becomes false"
+S205,1,1,YES,,,,,,,,,"<DECL> has this change as ""fit: the other runs"", with a proof that a witness becomes false","mutants.txt has this change as ""Fit: the other runs"", with a proof that a witness becomes false"
+S206,1,1,YES,,,,,,,,,"<DECL> has this change as ""pad: a product"", which makes a witness false","mutants.txt has this change as ""Pad: a product"", which makes a witness false"
+S207,1,1,YES,,,,,,,,,a larger universe holds the same programs,a larger universe holds the same programs
+S208,1,1,YES,,,,,,,,,"<DECL> has this change as ""definition: some distinguisher"", with a proof that a witness becomes false","mutants.txt has this change as ""definition: some distinguisher"", with a proof that a witness becomes false"
+S209,1,1,YES,,,,,,,,,"<DECL> has this change as ""definition: no distinguisher"", with a proof that a witness becomes false","mutants.txt has this change as ""definition: no distinguisher"", with a proof that a witness becomes false"
+S210,1,1,YES,,,,,,,,,"<DECL> has this change as ""definition: no budget"", with a proof that a witness becomes false","mutants.txt has this change as ""definition: no budget"", with a proof that a witness becomes false"
+S211,1,1,YES,,,,,,,,,"<DECL> has this change as ""definition: no bound"", with a proof that a witness becomes false","mutants.txt has this change as ""definition: no bound"", with a proof that a witness becomes false"
+S212,1,1,YES,,,,,,,,,"<DECL> has this change as ""definition: strict"", with a proof that a witness becomes false","mutants.txt has this change as ""definition: strict"", with a proof that a witness becomes false"
+S213,1,1,YES,,,,,,,,,"<DECL> has this change as ""definition: reversed"", with a proof that a witness becomes false","mutants.txt has this change as ""definition: reversed"", with a proof that a witness becomes false"
+S214,1,1,YES,,,,,,,,,"<DECL> has this change as ""definition: q + ε"", with a proof that a witness becomes false","mutants.txt has this change as ""definition: q + ε"", with a proof that a witness becomes false"
+S215,1,1,YES,,,,,,,,,a weaker bound,a weaker bound
+S216,1,1,YES,,,,,,,,,the other curve; lean refuses the proof at a limit,the other curve; Lean refuses the proof at a limit
+S217,1,1,YES,,,,,,,,,another length; lean refuses the proof at a limit,another length; Lean refuses the proof at a limit
+S218,1,1,YES,,,,,,,,,ill-formed; lean refuses the proof at a limit,ill-formed; Lean refuses the proof at a limit
+S219,1,1,YES,,,,,,,,,another number of tries; lean refuses the witness base_points_384 at a limit,another number of tries; Lean refuses the witness base_points_384 at a limit
+S220,1,1,YES,,,,,,,,,a weaker bound; lean refuses the witness base_points_521 at a limit,a weaker bound; Lean refuses the witness base_points_521 at a limit
+S221,1,1,YES,,,,,,,,,a hypothesis on another triple; the module does not end within the limits,a hypothesis on another triple; the module does not end within the limits
+S222,1,1,YES,,,,,,,,,another point on the left; the module does not end within the limits,another point on the left; the module does not end within the limits
+S223,1,1,YES,,,,,,,,,ill-formed; the module does not end within the limits,ill-formed; the module does not end within the limits
+S224,1,1,YES,,,,,,,,,a larger bound follows from the stated one,a larger bound follows from the stated one
+S225,1,1,YES,,,,,,,,,key generation is the same for both ways of signing,key generation is the same for both ways of signing
+S226,1,1,YES,,,,,,,,,"the value is returned only where a coin stops the judge, which the premise excludes","the value is returned only where a coin stops the judge, which the premise excludes"
+S227,1,1,YES,,,,,,,,,"the oracle answers a query to the xof with a string, so this branch is not taken","the oracle answers a query to the XOF with a string, so this branch is not taken"
+S228,1,1,YES,,,,,,,,,a special case of the statement,a special case of the statement

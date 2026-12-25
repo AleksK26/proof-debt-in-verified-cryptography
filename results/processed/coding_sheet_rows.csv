@@ -1,0 +1,869 @@
+row_id,shape_id,note,survivors_file,line,declaration,change_from,change_to,reason
+R0001,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,2,Bridge.Bounds,2,3,undecided: the proof of Bridge.program_bound stops at a limit of Lean
+R0002,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,3,Threshold.Caller.fEk,+,-,undecided: the proof of CCode.c_committee.answers stops at a limit of Lean
+R0003,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,4,Threshold.Moulin.Free.Sure,33,32,undecided: the proof of Moulin.Free.same stops at a limit of Lean
+R0004,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,5,Threshold.Caller.fEk,+,-,undecided: the proof of CCode.c_committee.answers stops at a limit of Lean
+R0005,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,6,Threshold.Kem.On.sampleNTT,0,1,undecided: the proof of KemArrays.sample_eq stops at a limit of Lean
+R0006,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,7,Threshold.Moulin.SecureOnTQ,32,33,undecided: the proof of Moulin.Contains.secureOnTQ_still stops at a limit of Lean
+R0007,S100,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,8,Threshold.Moulin.deltaQ,1,2,"loosens a term that others outweigh, and the sums of the small terms keep their figures"
+R0008,S063,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,9,Threshold.Moulin.seeds,+,-,"a stronger statement, which also holds"
+R0009,S025,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,10,Lc.guard,s.adv w (S.tgt r) = false,True,"allows more runs, and the theorems hold for them too"
+R0010,S025,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,11,Lc.guard,s.adv h (S.tgt r) = false,True,"allows more runs, and the theorems hold for them too"
+R0011,S025,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,12,Lc.guard,otherKey S s h c (S.key r),True,"allows more runs, and the theorems hold for them too"
+R0012,S025,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,13,Lc.guard,s.share h c ≠ none,True,"allows more runs, and the theorems hold for them too"
+R0013,S025,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,14,Lc.guard,s.adv h c = false,True,"allows more runs, and the theorems hold for them too"
+R0014,S046,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,15,Lc.stored_means,s.npc x r < 3,False,"weakens a theorem in its own text, which claims.lock refuses"
+R0015,S025,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,16,Lc.writeOK,¬ below S s h (S.key r) (S.tgt r),True,"allows more runs, and the theorems hold for them too"
+R0016,S046,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,17,Moulin.Ident.exact_values,∧,∨,"weakens a theorem in its own text, which claims.lock refuses"
+R0017,S046,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,18,Moulin.Ident.outage_bound,1,2,"weakens a theorem in its own text, which claims.lock refuses"
+R0018,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,19,Threshold.Caller.answer,64,65,undecided: the proof of CCode.c_answer.answers stops at a limit of Lean
+R0019,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,20,Threshold.Moulin.Free.PickedT,n,r,undecided: the proof of Moulin.Free.sameMore stops at a limit of Lean
+R0020,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,21,Threshold.Moulin.HeardOn,33,34,undecided: the proof of Moulin.Toy.heardOn_covers stops at a limit of Lean
+R0021,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,22,Threshold.Moulin.HeardOn,+,-,undecided: the proof of Moulin.Toy.heardOn_covers stops at a limit of Lean
+R0022,S063,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,23,Threshold.Moulin.seedsQ,319,320,"a stronger statement, which also holds"
+R0023,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,24,Fips.Verify,384,256,undecided: the proof of Orc.verify_eq stops at a limit of Lean
+R0024,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,25,Threshold.Moulin.Aligned,n,q,undecided: the proof of Moulin.Toy.aligned_covers stops at a limit of Lean
+R0025,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,26,Threshold.Moulin.Free.Parted,q,n,undecided: the proof of Moulin.Free.sameSide stops at a limit of Lean
+R0026,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,27,Threshold.Moulin.Free.SecureT,g,n,undecided: the proof of Moulin.Free.same stops at a limit of Lean
+R0027,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,28,Threshold.Moulin.Free.SecureTQ,n,k,undecided: the proof of Moulin.Free.same stops at a limit of Lean
+R0028,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,29,Threshold.Moulin.Free.Sure,q,n,undecided: the proof of Moulin.Free.same stops at a limit of Lean
+R0029,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,30,Threshold.Moulin.Heard,3,2,undecided: the proof of Moulin.Toy.heard_covers stops at a limit of Lean
+R0030,S009,000001-threshold-ml-dsa,000001-threshold-ml-dsa/machine/survivors.txt,31,Threshold.Moulin.Heard,g,k,undecided: the proof of Moulin.Toy.heard_covers stops at a limit of Lean
+R0031,S047,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,1,PQ.Sha3.fresh,.1,.2,"another content of a new object: the claims api and hashing would be false for the code, not weaker"
+R0032,S047,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,2,PQ.Sha3.fresh,0,1,"another content of a new object: the claims api and hashing would be false for the code, not weaker"
+R0033,S101,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,3,PQ.Sha3.object,220,219,"one byte less of the counters is read, so the claim is stronger"
+R0034,S102,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,4,PQ.Sha3.output,0,1,equivalent: every rate is above 1
+R0035,S103,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,5,PQ.Sha3.squeezing,false,true,"the claims on C functions read the parameters and the status of a signature, and not the architecture"
+R0036,S047,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,6,PQ.Sha3.word32,*,+,"another content of a new object: the claims api and hashing would be false for the code, not weaker"
+R0037,S104,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,7,PQ.Spec.fit,0,1,"the contracts apply fit to strings of the full length, so the default is not read"
+R0038,S105,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,8,PQ.Spare,32,31,"a premise that more pages meet, so the claim is stronger"
+R0039,S106,000003-fast-mlkem-mldsa,000003-fast-mlkem-mldsa/lean/survivors.txt,9,PQ.readies,1600,1599,another size of the buffer: a proof about the ML-DSA functions fails (PQ.Dsa.Build.ran)
+R0040,S107,000004-fast-frodokem,000004-fast-frodokem/lean/survivors.txt,1,FrodoAsm.X86.sponge2_table,0,1,"the index is that of a lane, so the default is not taken"
+R0041,S023,000004-fast-frodokem,000004-fast-frodokem/lean-rust/survivors.txt,1,FrodoAsm.Verus.Kem.Calls,frodo.kernel.table_rows_sa layout out rows stride table first n count = ok out',True,the call fixes the types of the variables; without it Lean does not finish reading the text
+R0042,S023,000004-fast-frodokem,000004-fast-frodokem/lean-rust/survivors.txt,2,FrodoAsm.Verus.Kem.Calls,frodo.kernel.squeeze_rows form out stride states blocks = ok out',True,the call fixes the types of the variables; without it Lean does not finish reading the text
+R0043,S023,000004-fast-frodokem,000004-fast-frodokem/lean-rust/survivors.txt,3,FrodoAsm.Verus.Kem.Calls,a,a',the call fixes the types of the variables; without it Lean does not finish reading the text
+R0044,S023,000004-fast-frodokem,000004-fast-frodokem/lean-rust/survivors.txt,4,FrodoAsm.Verus.Kem.Calls,a',a,the call fixes the types of the variables; without it Lean does not finish reading the text
+R0045,S023,000004-fast-frodokem,000004-fast-frodokem/lean-rust/survivors.txt,5,FrodoAsm.Verus.Kem.Calls,"∃ pout prows ptable m m' out', step (table_rows_as (vLayout layout) pout prows (usz stride) ptable (usz n) g) m m' ∧ frodo.kernel.table_rows_as layout out rows stride table n = ok out' ∧ u8.view pout m = by8 out.val ∧ u8.view prows m = by8 rows.val ∧ u8.view ptable m = by8 table.val ∧ u8.view pout m' = by8 out'.val",True,the call fixes the types of the variables; without it Lean does not finish reading the text
+R0046,S023,000004-fast-frodokem,000004-fast-frodokem/lean-rust/survivors.txt,6,FrodoAsm.Verus.Kem.Calls,"∃ pout pstates m m' out', step (squeeze_rows (vSqueeze form) pout (usz stride) pstates (usz blocks)) m m' ∧ frodo.kernel.squeeze_rows form out stride states blocks = ok out' ∧ u8.view pout m = by8 out.val ∧ u64.view pstates m = by64 states.val ∧ u8.view pout m' = by8 out'.val",True,the call fixes the types of the variables; without it Lean does not finish reading the text
+R0047,S023,000004-fast-frodokem,000004-fast-frodokem/lean-rust/survivors.txt,7,FrodoAsm.Verus.Kem.Calls,"∃ pa m m' a', step (kernel_permute pa) m m' ∧ sha3.kernel_permute kc a = ok a' ∧ u64.view ⟨pa, 25⟩ m = by64 a.val ∧ u64.view ⟨pa, 25⟩ m' = by64 a'.val",True,the call fixes the types of the variables; without it Lean does not finish reading the text
+R0048,S108,000004-fast-frodokem,000004-fast-frodokem/lean-rust/survivors.txt,8,Rust.Spec.Machine,,,"the proof is refused at the limit of depth, while Lean compares two lists of bytes"
+R0049,S109,000006-faest,000006-faest/lean/survivors.txt,1,Faest.Spec.Alg,,,the signer does not read the top coefficient
+R0050,S110,000006-faest,000006-faest/lean/survivors.txt,2,Faest.Spec.IdealCipher,,,under the hypothesis on the calls both worlds have the same distribution
+R0051,S111,000006-faest,000006-faest/lean/survivors.txt,3,Faest.Spec.QIdealCipher,,,the larger value still gives the figures
+R0052,S112,000006-faest,000006-faest/lean/survivors.txt,4,Faest.Spec.Separation,,,the new term can be taken as zero
+R0053,S017,000006-faest,000006-faest/lean/survivors.txt,5,Faest.Spec.Separation,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0054,S113,000006-faest,000006-faest/lean/survivors.txt,6,Rep3.Spec.Example,,,the premise only says for which sets the assumed values are meant
+R0055,S114,000006-faest,000006-faest/lean/survivors.txt,7,Rep3.Spec.RealReductions,,,"running time is not modelled, and the result of the search is not used"
+R0056,S115,000006-faest,000006-faest/lean/survivors.txt,8,Faest.Spec.Scheme,,,"the default is never read, by Equivalent.hidden_leaf_exists"
+R0057,S116,000006-faest,000006-faest/lean/survivors.txt,9,Potluck.Spec.StaticSketch,,,the stronger statement is true as well
+R0058,S117,000006-faest,000006-faest/lean/survivors.txt,10,Potluck.Spec.StaticGame,,,any constant in the hidden places gives the same condition
+R0059,S118,000006-faest,000006-faest/lean/survivors.txt,11,Faest.Spec.Scheme,,,"the extra bits are cut off, by Equivalent.more_key_bits"
+R0060,S024,000006-faest,000006-faest/lean/survivors.txt,12,Faest.Spec.Separation,,,"a check itself says less, and nothing pins it"
+R0061,S017,000006-faest,000006-faest/lean/survivors.txt,13,Faest.Spec.QIdealCipher,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0062,S017,000006-faest,000006-faest/lean/survivors.txt,14,Potluck.Spec.TightStatement,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0063,S119,000006-faest,000006-faest/lean/survivors.txt,15,Faest.Spec.IdealCipher,,,"a larger count gives weaker bounds, which appear to hold as well"
+R0064,S048,000006-faest,000006-faest/lean/survivors.txt,16,Potluck.Spec.TightIdeal,,,the stronger statement appears to be true as well
+R0065,S024,000006-faest,000006-faest/lean/survivors.txt,17,Potluck.Spec.BlackBoxV3,,,"a check itself says less, and nothing pins it"
+R0066,S120,000006-faest,000006-faest/lean/survivors.txt,18,Potluck.Spec.UnmodifiedDirect,,,the default is never read
+R0067,S017,000006-faest,000006-faest/lean/survivors.txt,19,Faest.Spec.Statement,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0068,S024,000006-faest,000006-faest/lean/survivors.txt,20,Faest.Spec.Separation,,,"a check itself says less, and nothing pins it"
+R0069,S017,000006-faest,000006-faest/lean/survivors.txt,21,Faest.Spec.QIdealCipher,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0070,S121,000006-faest,000006-faest/lean/survivors.txt,22,Faest.Spec.QReductions,,,a larger term gives a weaker true bound with the same figures
+R0071,S017,000006-faest,000006-faest/lean/survivors.txt,23,Faest.Spec.QIdealCipher,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0072,S048,000006-faest,000006-faest/lean/survivors.txt,24,Faest.Spec.Separation,,,the stronger statement appears to be true as well
+R0073,S017,000006-faest,000006-faest/lean/survivors.txt,25,Potluck.Spec.QuantumStatement,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0074,S024,000006-faest,000006-faest/lean/survivors.txt,26,Potluck.Spec.LevelsValues,,,"a check itself says less, and nothing pins it"
+R0075,S024,000006-faest,000006-faest/lean/survivors.txt,27,Faest.Spec.Separation,,,"a check itself says less, and nothing pins it"
+R0076,S024,000006-faest,000006-faest/lean/survivors.txt,28,Potluck.Spec.LevelsValues,,,"a check itself says less, and nothing pins it"
+R0077,S122,000006-faest,000006-faest/lean/survivors.txt,29,Faest.Spec.QStatement,,,"the statement holds for every bit of the first value, by Equivalent.deutsch_any_bit"
+R0078,S017,000006-faest,000006-faest/lean/survivors.txt,30,Faest.Spec.Separation,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0079,S048,000006-faest,000006-faest/lean/survivors.txt,31,Potluck.Spec.NoCounter,,,the stronger statement appears to be true as well
+R0080,S024,000006-faest,000006-faest/lean/survivors.txt,32,Faest.Spec.Separation,,,"a check itself says less, and nothing pins it"
+R0081,S017,000006-faest,000006-faest/lean/survivors.txt,33,Potluck.Spec.StaticStatement,,,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0082,S123,000006-faest,000006-faest/lean/survivors.txt,34,Shamir.Spec.Party,,,subtraction of natural numbers makes the new case equal to a batch of the first step
+R0083,S124,000006-faest,000006-faest/lean/survivors.txt,35,Shamir.Spec.Worlds,,,the other direction follows for the environment that negates its guess
+R0084,S017,000006-faest,000006-faest/lean/survivors.txt,36,Faest.QSignNumbers,81,80,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0085,S125,000006-faest,000006-faest/lean/survivors.txt,37,Faest.Rep3.E2E.Instance,0,1,"the default stands for a party that has not joined, and every proof holds with another value"
+R0086,S017,000006-faest,000006-faest/lean/survivors.txt,38,Faest.QSignNumbers,^,*,"the statement itself says less and stays true, so its constants and ranges rest on reading"
+R0087,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,2,MlDsa.Fips.mask,1,2,same bit length
+R0088,S064,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,3,MlDsa.Fips.expandS,11,12,"one more stream, which counts only if it runs out; refused by the proofs of the bridge"
+R0089,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,4,MlDsa.Fips.expandS,256,257,"same results: the further entry is not read, or is 0"
+R0090,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,5,MlDsa.Fips.expandMask,5,6,"same results: the further entry is not read, or is 0"
+R0091,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,6,MlDsa.Fips.keyGen,128,129,"same results: the further entry is not read, or is 0"
+R0092,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,7,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0093,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,8,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0094,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,9,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0095,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,10,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0096,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,11,MlDsa.Fips.keyGen,32,33,"same results: the further entry is not read, or is 0"
+R0097,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,12,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0098,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,13,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0099,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,14,MlDsa.Fips.expandMask,640,641,"same results: the further entry is not read, or is 0"
+R0100,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,15,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0101,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,16,MlDsa.Fips.keyGen,64,65,"same results: the further entry is not read, or is 0"
+R0102,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,17,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0103,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,18,MlDsa.Fips.keyGen,5,6,"same results: the further entry is not read, or is 0"
+R0104,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,19,MlDsa.Fips.keyGen,32,33,"same results: the further entry is not read, or is 0"
+R0105,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,20,MlDsa.Fips.pass,261888,261887,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0106,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,21,MlDsa.Fips.pass,261888,261889,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0107,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,22,MlDsa.Fips.pass,261888,261889,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0108,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,23,MlDsa.Fips.pass,261888,261887,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0109,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,24,MlDsa.Fips.pass,256,257,"same results: the further entry is not read, or is 0"
+R0110,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,25,MlDsa.Fips.pass,<,≤,"same results: the further entry is not read, or is 0"
+R0111,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,26,MlDsa.Fips.pass,<,≤,"same results: the further entry is not read, or is 0"
+R0112,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,27,MlDsa.Fips.pass,256,257,"same results: the further entry is not read, or is 0"
+R0113,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,28,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0114,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,29,MlDsa.Fips.pass,261888,261887,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0115,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,30,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0116,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,31,MlDsa.Fips.pass,261888,261889,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0117,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,32,MlDsa.Fips.pass,<,≤,"same results: the further entry is not read, or is 0"
+R0118,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,33,MlDsa.Fips.pass,6,5,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0119,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,34,MlDsa.Fips.pass,6,7,"same results: the further entry is not read, or is 0"
+R0120,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,35,MlDsa.Fips.pass,∃,∀,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0121,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,36,MlDsa.Fips.pass,∃,∀,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0122,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,37,MlDsa.Fips.pass,261888,261887,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0123,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,38,MlDsa.Fips.pass,<,≤,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0124,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,39,MlDsa.Fips.pass,261888,261889,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0125,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,40,MlDsa.Fips.pass,≤,<,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0126,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,41,MlDsa.Fips.pass,256,255,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0127,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,42,MlDsa.Fips.pass,256,257,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0128,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,43,MlDsa.Fips.pass,<,≤,"same results: the further entry is not read, or is 0"
+R0129,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,44,MlDsa.Fips.pass,<,≤,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0130,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,45,MlDsa.Fips.pass,6,7,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0131,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,46,MlDsa.Fips.pass,5,6,"same results: the further entry is not read, or is 0"
+R0132,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,47,MlDsa.Fips.pass,j,i,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0133,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,48,Keccak.octet,1,2,"same results: the further entry is not read, or is 0"
+R0134,S049,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,49,MlDsa.Fips.signMu,1024,1023,another bound on attempts; refused by the proof of Bridge.bounded
+R0135,S049,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,50,MlDsa.Fips.signMu,1024,1025,another bound on attempts; refused by the proof of Bridge.bounded
+R0136,S050,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,51,MlDsa.xof,63,62,same number of chunks for the lengths that ML-DSA asks for
+R0137,S050,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,52,MlDsa.xof,64,65,same number of chunks for the lengths that ML-DSA asks for
+R0138,S065,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,53,MlDsa.xof,63,64,same results: further chunks are not read
+R0139,S065,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,54,MlDsa.xof,64,63,same results: further chunks are not read
+R0140,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,55,MlDsa.Fips.pass,i,j,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0141,S033,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,56,OnLists.fit,0,1,same results: the default is never read
+R0142,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,57,OnLists.poly,256,257,"same results: the further entry is not read, or is 0"
+R0143,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,58,OnLists.withGamma,γ = (q - 1) / 88,False,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0144,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,59,OnLists.withGamma,88,89,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0145,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,60,OnLists.withGamma,88,87,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0146,S051,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,61,OnLists.withGamma,-,+,same quotient
+R0147,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,62,OnLists.withGamma,ML_DSA_44,ML_DSA_65,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0148,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,63,OnLists.withGamma,1,2,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0149,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,64,OnLists.withGamma,/,*,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0150,S051,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,65,OnLists.withGamma,1,0,same quotient
+R0151,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,66,OnLists.highBits,γ,r,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0152,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,67,OnLists.lowBits,γ,r,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0153,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,68,OnLists.makeHint,γ,r,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0154,S034,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,69,OnLists.sigEncode,ones (rows k h) ≤ ω,True,not accepted: sigEncode has no proof of its ranges
+R0155,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,70,OnLists.makeHint,γ,z,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0156,S034,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,71,OnLists.sigEncode,2,3,not accepted: sigEncode has no proof of its ranges
+R0157,S066,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,72,OnLists.rejNTTPoly,1008,1009,same results: one more byte is no triple
+R0158,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,73,OnLists.rejNTTPoly,256,257,"same results: the further entry is not read, or is 0"
+R0159,S033,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,74,OnLists.sampleInBall,0,1,same results: the default is never read
+R0160,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,75,OnLists.verify,-,+,same bit length
+R0161,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,76,OnLists.verify,1,2,same bit length
+R0162,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,77,OnLists.verify,1,0,same bit length
+R0163,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,78,OnLists.verify,1,2,same bit length
+R0164,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,79,MlDsa.Fips.expandMask,4,5,"same results: the further entry is not read, or is 0"
+R0165,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,80,MlDsa.Fips.keyGen,128,129,"same results: the further entry is not read, or is 0"
+R0166,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,81,MlDsa.Fips.keyGen,32,33,"same results: the further entry is not read, or is 0"
+R0167,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,82,MlDsa.Fips.keyGen,32,33,"same results: the further entry is not read, or is 0"
+R0168,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,83,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0169,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,84,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0170,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,85,MlDsa.Fips.pass,<,≤,"same results: the further entry is not read, or is 0"
+R0171,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,86,MlDsa.Fips.pass,4,5,"same results: the further entry is not read, or is 0"
+R0172,S050,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,87,MlDsa.xof,63,62,same number of chunks for the lengths that ML-DSA asks for
+R0173,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,88,OnLists.poly,256,257,"same results: the further entry is not read, or is 0"
+R0174,S051,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,89,OnLists.withGamma,1,0,same quotient
+R0175,S034,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,90,OnLists.sigEncode,2,3,not accepted: sigEncode has no proof of its ranges
+R0176,S066,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,91,OnLists.rejNTTPoly,1008,1009,same results: one more byte is no triple
+R0177,S033,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,92,OnLists.sampleInBall,0,1,same results: the default is never read
+R0178,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,93,OnLists.verify,1,0,same bit length
+R0179,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,94,OnLists.verify,-,+,same bit length
+R0180,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,95,OnLists.verify,1,2,same bit length
+R0181,S064,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,96,MlDsa.Fips.expandS,15,16,"one more stream, which counts only if it runs out; refused by the proofs of the bridge"
+R0182,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,97,MlDsa.Fips.mask,1,2,same bit length
+R0183,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,98,MlDsa.Fips.expandS,256,257,"same results: the further entry is not read, or is 0"
+R0184,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,99,MlDsa.Fips.keyGen,128,129,"same results: the further entry is not read, or is 0"
+R0185,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,100,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0186,S012,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,101,MlDsa.Fips.pass,!,,not accepted: the index has no proof of its bound
+R0187,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,102,MlDsa.Fips.pass,261888,261889,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0188,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,103,MlDsa.Fips.pass,<,≤,"same results: the further entry is not read, or is 0"
+R0189,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,104,MlDsa.Fips.pass,8,9,"same results: the further entry is not read, or is 0"
+R0190,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,105,MlDsa.Fips.pass,7,8,"same results: the further entry is not read, or is 0"
+R0191,S005,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,106,MlDsa.Fips.pass,256,257,"same results: the further entry is not read, or is 0"
+R0192,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,107,MlDsa.Fips.pass,∃,∀,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0193,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,108,MlDsa.Fips.pass,8,9,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0194,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,109,MlDsa.Fips.pass,261888,261887,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0195,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,110,MlDsa.Fips.pass,261888,261889,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0196,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,111,MlDsa.Fips.pass,<,≤,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0197,S007,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,112,MlDsa.Fips.pass,j,i,"same results: τ 2^12 < γ₂, so the test on ct₀ never fails"
+R0198,S049,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,113,MlDsa.Fips.signMu,1024,1025,another bound on attempts; refused by the proof of Bridge.bounded
+R0199,S010,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,114,OnLists.withGamma,1,2,same results at this set: each γ other than that of ML-DSA-44 selects the rounding of ML-DSA-65 and -87
+R0200,S034,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,115,OnLists.sigEncode,2,3,not accepted: sigEncode has no proof of its ranges
+R0201,S033,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,116,OnLists.sampleInBall,0,1,same results: the default is never read
+R0202,S019,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-fips.txt,117,OnLists.verify,-,+,same bit length
+R0203,S126,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,2,MlDsa.Lang.C.E.level,14,13,"more brackets, same meaning"
+R0204,S067,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,3,MlDsa.Lang.C.name,.any,.all,"other names for objects; where the printed C changes, the stage generated refuses it"
+R0205,S067,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,4,MlDsa.Lang.C.name,||,&&,"other names for objects; where the printed C changes, the stage generated refuses it"
+R0206,S029,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,5,MlDsa.Lang.C.into,≤,<,"another tree, for which the theorems hold too; where the printed C changes, the stage generated refuses it"
+R0207,S068,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,6,MlDsa.Lang.C.arg,true,false,changes the text and no tree's meaning; the stage generated refuses the changed C
+R0208,S029,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,7,MlDsa.Lang.C.update,w,w',"another tree, for which the theorems hold too; where the printed C changes, the stage generated refuses it"
+R0209,S029,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,8,MlDsa.Lang.C.update,-,+,"another tree, for which the theorems hold too; where the printed C changes, the stage generated refuses it"
+R0210,S127,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,9,MlDsa.Lang.C.ring,b,a,another tree; the proof that it computes the expression meets a limit
+R0211,S029,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,10,MlDsa.Lang.C.into,≥,>,"another tree, for which the theorems hold too; where the printed C changes, the stage generated refuses it"
+R0212,S029,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,11,MlDsa.Lang.C.into,14,13,"another tree, for which the theorems hold too; where the printed C changes, the stage generated refuses it"
+R0213,S068,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,12,MlDsa.Lang.C.usesIo,false,true,changes the text and no tree's meaning; the stage generated refuses the changed C
+R0214,S069,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,13,MlDsa.Lang.Program.check,names.eraseDups.length != names.length,False,"a weaker test of names, on which no semantics depends; printedNames and parse.py check the names of the program"
+R0215,S069,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors-language.txt,14,MlDsa.Lang.goodName,&&,||,"a weaker test of names, on which no semantics depends; printedNames and parse.py check the names of the program"
+R0216,S070,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors.txt,2,MlDsa.Claim.Δ,/,*,"another statement, which claims.lock refuses; the proof of meanDelta meets a limit"
+R0217,S070,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors.txt,3,MlDsa.Claim.Δ,3,4,"another statement, which claims.lock refuses; the proof of meanDelta meets a limit"
+R0218,S071,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors.txt,4,MlDsa.Claim.toOneOracleDirect,≤,≥,"another statement, which claims.lock refuses; the proof meets a limit"
+R0219,S071,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors.txt,5,MlDsa.Claim.toOneOracleDirect,q,r,"another statement, which claims.lock refuses; the proof meets a limit"
+R0220,S128,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors.txt,6,MlDsa.Target.small,14336,14335,"one round fewer, for which the bound holds too; counts.txt refuses it"
+R0221,S129,000007-verified-ml-dsa,000007-verified-ml-dsa/lean/survivors.txt,7,MlDsa.View.signMu,s₂,s₁,another attempt than the signer shows; the proof of leakyShows meets a limit
+R0222,S130,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,2,Selection.Mqom.IdealBoundKinds,*,+,"the proof of idealBoundKinds does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0223,S131,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,3,Selection.Mqom.Params.eta,128,129,the same value: the divisor is 8 or 16
+R0224,S132,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,4,Selection.Mqom.PreBoundFast,≤,<,"the proof of preBoundFast does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0225,S133,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,5,Selection.Mqom.TwoOpenings,ch',ch,the premise can no longer hold; claims.lock refuses the change
+R0226,S134,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,6,Selection.Mqom.simSession,ch.isSome,True,"the proof of ex_simSession does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0227,S072,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,7,Selection.MqomOne.CompactIdealBound,≤,<,"the proof of compactIdealBound does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0228,S072,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,8,Selection.MqomOne.CompactIdealBound,≤,≥,"the proof of compactIdealBound does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0229,S052,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,9,Selection.MqomOne.CompactSize,entries .fast = 153,True,drops a clause of the statement itself; claims.lock refuses the change
+R0230,S026,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,10,Selection.MqomOne.Levels,≤,<,also true: the numbers leave room; claims.lock refuses the change
+R0231,S052,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,11,Selection.MqomOne.Levels,"ot.map (fun P => P.tau * (depth P + 5)) = [306, 240, 220]",True,drops a clause of the statement itself; claims.lock refuses the change
+R0232,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,12,Selection.MqomOne.Levels,^,*,weakens the statement itself; claims.lock refuses the change
+R0233,S073,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,13,Selection.Protocol.Sanity.DegreesFit,5,4,also true: the degree is at least r + 2; claims.lock refuses the change
+R0234,S073,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,14,Selection.Protocol.Sanity.DegreesFit,2,3,also true: the degree is at least r + 2; claims.lock refuses the change
+R0235,S026,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,15,Selection.Sdith.DeployedLevel,qc,Q,also true: the numbers leave room; claims.lock refuses the change
+R0236,S052,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,16,Selection.Sdith.DeployedLevel,T.terms qc checks q < 1,True,drops a clause of the statement itself; claims.lock refuses the change
+R0237,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,17,Selection.Sdith.DeployedLevel,2,1,weakens the statement itself; claims.lock refuses the change
+R0238,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,18,Selection.Sdith.DeployedLevel,Q,qc,weakens the statement itself; claims.lock refuses the change
+R0239,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,19,Selection.Sdith.DeployedLevel,≤,<,weakens the statement itself; claims.lock refuses the change
+R0240,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,20,Selection.Sdith.DeployedLevel,Q,qc,weakens the statement itself; claims.lock refuses the change
+R0241,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,21,Selection.Sdith.DeployedLevel,Q,checks,weakens the statement itself; claims.lock refuses the change
+R0242,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,22,Selection.Sdith.OneKeyLevel,2,1,weakens the statement itself; claims.lock refuses the change
+R0243,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,23,Selection.Sdith.OneKeyLevel,<,≤,weakens the statement itself; claims.lock refuses the change
+R0244,S135,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,24,Selection.Sdith.PrfReductions,≤,<,"the proof of prfReductions does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0245,S074,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,25,Selection.Sdith.SelCallsRandom,2,1,"the proof of selCallsRandom does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0246,S026,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,26,Selection.Sdith.Signs,1000,1001,also true: the numbers leave room; claims.lock refuses the change
+R0247,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,27,Selection.Sdith.WordsBelow,185,186,weakens the statement itself; claims.lock refuses the change
+R0248,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,28,Selection.Seeds.BoundGrows,≤,<,weakens the statement itself; claims.lock refuses the change
+R0249,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,29,Selection.Seeds.BoundGrows,1,2,weakens the statement itself; claims.lock refuses the change
+R0250,S015,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,30,Selection.Seeds.HashedFastLevel,61,62,weakens the statement itself; claims.lock refuses the change
+R0251,S026,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,31,Selection.Seeds.HashedFastLevel,39166,39167,also true: the numbers leave room; claims.lock refuses the change
+R0252,S026,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,32,Selection.Seeds.HashedFastLevel,+,-,also true: the numbers leave room; claims.lock refuses the change
+R0253,S026,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,33,Selection.Seeds.HashedFastLevel,5,6,also true: the numbers leave room; claims.lock refuses the change
+R0254,S136,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,34,Selection.Spec.MqomOne.Share,,,"the proof of signs does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0255,S074,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,35,Selection.Spec.Sdith.Share,,,"the proof of selCallsRandom does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0256,S075,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,36,Selection.ToyPublic,1024,1023,"the proof of toyPublic does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0257,S075,000008-threshold-mpc-in-the-head,000008-threshold-mpc-in-the-head/lean/survivors.txt,37,Selection.ToyPublic,1024,1025,"the proof of toyPublic does not go through, but Lean stops at its limit of steps or depth; claims.lock refuses the change"
+R0258,S137,000009-hash-based-ppss,000009-hash-based-ppss/lean/survivors.txt,1,OneRound.Scene.Pr_not_done,n,q,"the first part of a history is the observed value, which does not depend on the number of queries"
+R0259,S076,000009-hash-based-ppss,000009-hash-based-ppss/lean/survivors.txt,2,OneRound.Sharing.value,<,≤,"the further term is the pair value of the server with itself, which is 0"
+R0260,S076,000009-hash-based-ppss,000009-hash-based-ppss/lean/survivors.txt,3,OneRound.Sharing.value,<,≤,"the further term is the pair value of the server with itself, which is 0"
+R0261,S053,000010-single-framework,000010-single-framework/lean/survivors.txt,2,Frm.Ad.Eng.All.linBox,false,true,the field cor is not read; the layers with adaptive corruptions take the corrupt set of the moment
+R0262,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,3,Frm.Ad.Eng.catchUp,f = t.2.1,False,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0263,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,4,Frm.Ad.Eng.ecdsa_plain,0,1,a default value for records that no map reads
+R0264,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,5,Frm.Ad.Eng.ecdsa_plain,0,1,a default value for records that no map reads
+R0265,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,6,Frm.Ad.Eng.ecdsa_plain,0,1,a default value for records that no map reads
+R0266,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,7,Frm.Ad.Eng.ecdsa_plain,0,1,a default value for records that no map reads
+R0267,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,8,Frm.Ad.Eng.ecdsa_plain,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0268,S053,000010-single-framework,000010-single-framework/lean/survivors.txt,9,Frm.Ad.Eng.fieldBox,false,true,the field cor is not read; the layers with adaptive corruptions take the corrupt set of the moment
+R0269,S138,000010-single-framework,000010-single-framework/lean/survivors.txt,10,Frm.Ad.Eng.gauss,0,1,"the row was chosen for a first entry that is not 0, so it is not empty"
+R0270,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,11,Frm.Ad.Eng.oil_plain,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0271,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,12,Frm.Ad.Eng.pair_plain,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0272,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,13,Frm.Ad.Eng.plain_cma,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0273,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,14,Frm.Ad.Eng.plain_field,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0274,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,15,Frm.Ad.Eng.plain_pre,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0275,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,16,Frm.Ad.Eng.seeded_plain,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0276,S035,000010-single-framework,000010-single-framework/lean/survivors.txt,17,Frm.Ad.Eng.shamirLe_falls,f,g,the simulator does not read the allowed corrupt sets
+R0277,S035,000010-single-framework,000010-single-framework/lean/survivors.txt,18,Frm.Ad.Eng.shamirLe_falls,f,m,the simulator does not read the allowed corrupt sets
+R0278,S035,000010-single-framework,000010-single-framework/lean/survivors.txt,19,Frm.Ad.Eng.shamirLe_plain,f,g,the simulator does not read the allowed corrupt sets
+R0279,S035,000010-single-framework,000010-single-framework/lean/survivors.txt,20,Frm.Ad.Eng.shamirLe_plain,f,m,the simulator does not read the allowed corrupt sets
+R0280,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,21,Frm.Ad.Eng.shamirLe_plain,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0281,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,22,Frm.Ad.Ext.ext_cma,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0282,S020,000010-single-framework,000010-single-framework/lean/survivors.txt,23,Frm.Ad.Ext.oil_ext,inv,pt,"the real layer reads the inverses only in the dealing, for the empty list"
+R0283,S139,000010-single-framework,000010-single-framework/lean/survivors.txt,24,Frm.Ad.Pad.advU,d,m,"adv reads the cap only for deliveries, which are answered above"
+R0284,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,25,Frm.Ad.Pad.bls₂_shares,0,1,"the source has no presignature, so none is drawn"
+R0285,S054,000010-single-framework,000010-single-framework/lean/survivors.txt,26,Frm.Ad.Pad.free,1,0,"the cap enters only the field adv of host, which is replaced here"
+R0286,S054,000010-single-framework,000010-single-framework/lean/survivors.txt,27,Frm.Ad.Pad.free,1,2,"the cap enters only the field adv of host, which is replaced here"
+R0287,S140,000010-single-framework,000010-single-framework/lean/survivors.txt,28,Frm.Ad.Pad.shamir,g,m,"for m ≥ g only the first g coefficients are read; for m < g the degree falls, which can make a claim false but not weaker"
+R0288,S022,000010-single-framework,000010-single-framework/lean/survivors.txt,29,Frm.Ad.Pad.shares_cma,m,d,"the new name is not bound here, so the change renames a variable"
+R0289,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,30,Frm.Ad.Pad.shares_cma,m,f,"a weaker statement, which claims.lock refuses"
+R0290,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,31,Frm.Ad.Pad.shares_cma,m,g,"a weaker statement, which claims.lock refuses"
+R0291,S022,000010-single-framework,000010-single-framework/lean/survivors.txt,32,Frm.Ad.Pad.shares_program,m,d,"the new name is not bound here, so the change renames a variable"
+R0292,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,33,Frm.Ad.Pad.shares_program,m,f,"a weaker statement, which claims.lock refuses"
+R0293,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,34,Frm.Ad.Pad.shares_program,m,g,"a weaker statement, which claims.lock refuses"
+R0294,S054,000010-single-framework,000010-single-framework/lean/survivors.txt,35,Frm.Ad.Pad.untagged,d,m,"the cap enters only the field adv of host, which is replaced here"
+R0295,S053,000010-single-framework,000010-single-framework/lean/survivors.txt,36,Frm.Ad.Pad.wideBox,false,true,the field cor is not read; the layers with adaptive corruptions take the corrupt set of the moment
+R0296,S141,000010-single-framework,000010-single-framework/lean/survivors.txt,37,Frm.Ad.idealA,ok,fit,the honest interface of exec does not read the policy
+R0297,S142,000010-single-framework,000010-single-framework/lean/survivors.txt,38,Frm.Arr.Arr.valid,a.eng.needs ++ a.form.needs,a.form.needs ++ a.eng.needs,the order of the list does not matter
+R0298,S077,000010-single-framework,000010-single-framework/lean/survivors.txt,39,Frm.Arr.GivesStd,true,false,"the simulator asks for an output only after all honest members of an allowed set approved, and each allowed set of a valid configuration has an honest member"
+R0299,S077,000010-single-framework,000010-single-framework/lean/survivors.txt,40,Frm.Arr.GivesStd,true,false,"the simulator asks for an output only after all honest members of an allowed set approved, and each allowed set of a valid configuration has an honest member"
+R0300,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,41,Frm.Arr.GivesStd,F.gen.Supp x,True,a stronger statement
+R0301,S143,000010-single-framework,000010-single-framework/lean/survivors.txt,42,Frm.Arr.Sets,W,V,V equals W
+R0302,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,43,Frm.Arr.build,False,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0303,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,44,Frm.Arr.eddsa_two,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0304,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,45,Frm.Arr.fieldEnv,⁻¹,,"the definition has to meet the laws of its type, and their proof fails"
+R0305,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,46,Frm.Arr.fieldEnv,j,i,"the definition has to meet the laws of its type, and their proof fails"
+R0306,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,47,Frm.Arr.fieldEnv,-,+,"the definition has to meet the laws of its type, and their proof fails"
+R0307,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,48,Frm.Arr.fieldEnv,i,j,"the definition has to meet the laws of its type, and their proof fails"
+R0308,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,49,Frm.Arr.fieldEnv,⁻¹,,"the definition has to meet the laws of its type, and their proof fails"
+R0309,S144,000010-single-framework,000010-single-framework/lean/survivors.txt,50,Frm.Arr.full,False,True,"the parties ask this layer for sums only, so the sets for openings are not read"
+R0310,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,51,Frm.Arr.full,False,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0311,S145,000010-single-framework,000010-single-framework/lean/survivors.txt,52,Frm.Arr.gatedOn,0,1,"all parties are in one committee and the degree is the same for each, so its number does not matter"
+R0312,S146,000010-single-framework,000010-single-framework/lean/survivors.txt,53,Frm.Arr.gatedOn,False,True,"the simulator for sums reads cor and adm of these parameters, not the sets for verified openings"
+R0313,S147,000010-single-framework,000010-single-framework/lean/survivors.txt,54,Frm.Arr.gatedOn,False,True,"the layer for conditional sums reads cor and adm of these parameters, not the sets for verified openings"
+R0314,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,55,Frm.Arr.late_forced,∧,∨,"a weaker statement, which claims.lock refuses"
+R0315,S078,000010-single-framework,000010-single-framework/lean/survivors.txt,56,Frm.Arr.late_forced,1,0,"no valid configuration meets the changed premise, since f < T"
+R0316,S078,000010-single-framework,000010-single-framework/lean/survivors.txt,57,Frm.Arr.late_forced,+,-,"no valid configuration meets the changed premise, since f < T"
+R0317,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,58,Frm.Arr.macsF,lam,n,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0318,S036,000010-single-framework,000010-single-framework/lean/survivors.txt,59,Frm.Arr.seed_macs,k,lam,the system takes the length of the MACs and the cap from its arguments; the premise serves to say that the layer has MACs
+R0319,S036,000010-single-framework,000010-single-framework/lean/survivors.txt,60,Frm.Arr.seed_macs,k,n,the system takes the length of the MACs and the cap from its arguments; the premise serves to say that the layer has MACs
+R0320,S036,000010-single-framework,000010-single-framework/lean/survivors.txt,61,Frm.Arr.seed_macs,lam,k,the system takes the length of the MACs and the cap from its arguments; the premise serves to say that the layer has MACs
+R0321,S036,000010-single-framework,000010-single-framework/lean/survivors.txt,62,Frm.Arr.seed_macs,lam,n,the system takes the length of the MACs and the cap from its arguments; the premise serves to say that the layer has MACs
+R0322,S037,000010-single-framework,000010-single-framework/lean/survivors.txt,63,Frm.Arr.trace_dealt,V,H,Covered does not read this field of the call
+R0323,S037,000010-single-framework,000010-single-framework/lean/survivors.txt,64,Frm.Arr.trace_dealt,V,W,Covered does not read this field of the call
+R0324,S037,000010-single-framework,000010-single-framework/lean/survivors.txt,65,Frm.Arr.trace_dealt,H,V,Covered does not read this field of the call
+R0325,S037,000010-single-framework,000010-single-framework/lean/survivors.txt,66,Frm.Arr.trace_dealt,H,W,Covered does not read this field of the call
+R0326,S148,000010-single-framework,000010-single-framework/lean/survivors.txt,67,Frm.Con.OC,y,r,"renames a constructor, which offs names"
+R0327,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,68,Frm.Con.forge_dropped,forge (more P Z) true vf R T ≤ forge (more P Z) true vf I (σ.absorb T),True,"a weaker statement, which claims.lock refuses"
+R0328,S149,000010-single-framework,000010-single-framework/lean/survivors.txt,69,Frm.Con.fwd,0,1,"a signer that has accepted a list refuses every further list, whatever it holds"
+R0329,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,70,Frm.Con.own,true,false,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0330,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,71,Frm.Con.simAct,early = true,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0331,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,72,Frm.Con.simNet,t.named,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0332,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,73,Frm.Con.simNet,t.named = true,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0333,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,74,Frm.Con.simNet,t.named = true,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0334,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,75,Frm.Con.simNet,t.named = true,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0335,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,76,Frm.Con.std_alg,0,1,"a weaker statement, which claims.lock refuses"
+R0336,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,77,Frm.Con.std_alg_key,0,1,"a weaker statement, which claims.lock refuses"
+R0337,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,78,Frm.Con.std_ko_budget,qS,qH,"a weaker statement, which claims.lock refuses"
+R0338,S150,000010-single-framework,000010-single-framework/lean/survivors.txt,79,Frm.Con.test,false,true,the commitments answer a test of labels or values with a bit
+R0339,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,80,Frm.Con.track,0,1,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0340,S151,000010-single-framework,000010-single-framework/lean/survivors.txt,81,Frm.Con.track,0,1,"a signer opens only after it accepted a list, so the default list is not read"
+R0341,S152,000010-single-framework,000010-single-framework/lean/survivors.txt,82,Frm.Con.twoNonce,0,1,"the party is a member of the set, so its own factor replaces the start value"
+R0342,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,83,Frm.Con.twoNonce_keys_key,0,1,"a weaker statement, which claims.lock refuses"
+R0343,S079,000010-single-framework,000010-single-framework/lean/survivors.txt,84,Frm.Dl.box_shared,n,f,the field born does not depend on the number of slots
+R0344,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,85,Frm.Dl.box_shared,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0345,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,86,Frm.Dl.eagerBorn,1,0,"the definition has to meet the laws of its type, and their proof fails"
+R0346,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,87,Frm.Dl.eagerBorn,≠,=,"the definition has to meet the laws of its type, and their proof fails"
+R0347,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,88,Frm.Dl.eagerBorn,1,0,"the definition has to meet the laws of its type, and their proof fails"
+R0348,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,89,Frm.Dl.eagerBorn,1,2,"the definition has to meet the laws of its type, and their proof fails"
+R0349,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,90,Frm.Dl.eagerBorn,+,-,"the definition has to meet the laws of its type, and their proof fails"
+R0350,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,91,Frm.Dl.eagerBorn,0,1,"the definition has to meet the laws of its type, and their proof fails"
+R0351,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,92,Frm.Dl.eagerBorn,1,0,"the definition has to meet the laws of its type, and their proof fails"
+R0352,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,93,Frm.Dl.eagerBorn,1,0,"the definition has to meet the laws of its type, and their proof fails"
+R0353,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,94,Frm.Dl.gS,cor j = true,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0354,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,95,Frm.Dl.macsDealt,lam,n,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0355,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,96,Frm.Dl.nS,cor j = true,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0356,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,97,Frm.Dl.open_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0357,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,98,Frm.Dl.open_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0358,S153,000010-single-framework,000010-single-framework/lean/survivors.txt,99,Frm.Dl.ordinary,inv,pt,"inv enters only the sharing of 1, whose coefficients are 0 for the empty list, and the dealer does not read it"
+R0359,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,100,Frm.Dl.quad_ordinary,inv,pt,the weights do not depend on the inverses
+R0360,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,101,Frm.Dl.quad_ordinary,inv,pt,the pieces read of this sharing only which rows a party holds
+R0361,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,102,Frm.Dl.quad_ordinary,pt,inv,the pieces read of this sharing only which rows a party holds
+R0362,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,103,Frm.Dl.quad_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0363,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,104,Frm.Dl.quad_ordinary,inv,pt,the weights do not depend on the inverses
+R0364,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,105,Frm.Dl.quad_ordinary,inv,pt,the pieces read of this sharing only which rows a party holds
+R0365,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,106,Frm.Dl.quad_ordinary,pt,inv,the pieces read of this sharing only which rows a party holds
+R0366,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,107,Frm.Dl.quorum_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0367,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,108,Frm.Dl.quorum_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0368,S079,000010-single-framework,000010-single-framework/lean/survivors.txt,109,Frm.Dl.repSim,0,1,the field born does not depend on the number of slots
+R0369,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,110,Frm.Dl.repSim,1,0,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0370,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,111,Frm.Dl.repSim,-,+,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0371,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,112,Frm.Dl.rsa_dealt,0,1,a default value for records that no map reads
+R0372,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,113,Frm.Dl.rsa_dealt,0,1,a default value for records that no map reads
+R0373,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,114,Frm.Dl.rsa_dealt,0,1,a default value for records that no map reads
+R0374,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,115,Frm.Dl.simD,cor j,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0375,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,116,Frm.Dl.simD,cor j = true,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0376,S055,000010-single-framework,000010-single-framework/lean/survivors.txt,117,Frm.Dl.sum_paired,False,True,the allowed sets of these parameters are not read here
+R0377,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,118,Frm.Dl.sums_ordinary,inv,pt,the weights do not depend on the inverses
+R0378,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,119,Frm.Dl.sums_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0379,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,120,Frm.Dl.sums_ordinary,inv,pt,the weights do not depend on the inverses
+R0380,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,121,Frm.Dl.sums_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0381,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,122,Frm.Ev.Lev.realizes_key,0,1,"a weaker statement, which claims.lock refuses"
+R0382,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,123,Frm.Ev.bls_engine,0,1,"the source has no presignature, so none is drawn"
+R0383,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,124,Frm.Ev.elgamal_realizes,0,1,"the source has no presignature, so none is drawn"
+R0384,S080,000010-single-framework,000010-single-framework/lean/survivors.txt,125,Frm.Ev.level4_requests,T,n,the corrupt set does not depend on the threshold
+R0385,S080,000010-single-framework,000010-single-framework/lean/survivors.txt,126,Frm.Ev.level4_requests_at,T,d,the corrupt set does not depend on the threshold
+R0386,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,127,Frm.Ev.pai_realizes_key,0,1,"the source has no presignature, so none is drawn"
+R0387,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,128,Frm.Ev.pai_realizes_key,0,1,"the source has no presignature, so none is drawn"
+R0388,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,129,Frm.Ev.pai_realizes_key,0,1,"the source has no presignature, so none is drawn"
+R0389,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,130,Frm.Ev.pai_realizes_key,0,1,"the source has no presignature, so none is drawn"
+R0390,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,131,Frm.Ev.pai_realizes_key,0,1,a default value for records that no map reads
+R0391,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,132,Frm.Ev.pai_realizes_key,0,1,a default value for records that no map reads
+R0392,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,133,Frm.Ev.pai_realizes_key,0,1,a default value for records that no map reads
+R0393,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,134,Frm.Ev.pai_realizes_key,0,1,a default value for records that no map reads
+R0394,S154,000010-single-framework,000010-single-framework/lean/survivors.txt,135,Frm.Ev.ring_realizes,x0,x,"x and x0 are bound in another way, and both stay arbitrary"
+R0395,S027,000010-single-framework,000010-single-framework/lean/survivors.txt,136,Frm.Ev.rsa,.1,.2,a field that the program does not read; the statements take key and signer from fdh
+R0396,S027,000010-single-framework,000010-single-framework/lean/survivors.txt,137,Frm.Ev.rsa,.1,.2,a field that the program does not read; the statements take key and signer from fdh
+R0397,S027,000010-single-framework,000010-single-framework/lean/survivors.txt,138,Frm.Ev.rsa,%,/,a field that the program does not read; the statements take key and signer from fdh
+R0398,S027,000010-single-framework,000010-single-framework/lean/survivors.txt,139,Frm.Ev.rsa,^,*,a field that the program does not read; the statements take key and signer from fdh
+R0399,S027,000010-single-framework,000010-single-framework/lean/survivors.txt,140,Frm.Ev.rsa,.2,.1,a field that the program does not read; the statements take key and signer from fdh
+R0400,S027,000010-single-framework,000010-single-framework/lean/survivors.txt,141,Frm.Ev.rsa,.1,.2,a field that the program does not read; the statements take key and signer from fdh
+R0401,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,142,Frm.Ev.rsa_cma,0,1,"the source has no presignature, so none is drawn"
+R0402,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,143,Frm.Ev.rsa_cma,0,1,"the source has no presignature, so none is drawn"
+R0403,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,144,Frm.Ev.rsa_cma,0,1,"the source has no presignature, so none is drawn"
+R0404,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,145,Frm.Ev.rsa_realizes_key,0,1,"the source has no presignature, so none is drawn"
+R0405,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,146,Frm.Ev.rsa_realizes_key,0,1,"the source has no presignature, so none is drawn"
+R0406,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,147,Frm.Ev.rsa_realizes_key,0,1,"the source has no presignature, so none is drawn"
+R0407,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,148,Frm.Ev.rsa_realizes_key,0,1,a default value for records that no map reads
+R0408,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,149,Frm.Ev.rsa_realizes_key,0,1,a default value for records that no map reads
+R0409,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,150,Frm.Ev.rsa_realizes_key,0,1,a default value for records that no map reads
+R0410,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,151,Frm.Ev.rsa_realizes_key,0,1,"a weaker statement, which claims.lock refuses"
+R0411,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,152,Frm.Ev.unMod,b,a,"the definition has to meet the laws of its type, and their proof fails"
+R0412,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,153,Frm.Ev.unMod,*,+,"the definition has to meet the laws of its type, and their proof fails"
+R0413,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,154,Frm.Ev.unMod,a,b,"the definition has to meet the laws of its type, and their proof fails"
+R0414,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,155,Frm.Ev.unMod,1,0,"the definition has to meet the laws of its type, and their proof fails"
+R0415,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,156,Frm.Ev.unMod,1,2,"the definition has to meet the laws of its type, and their proof fails"
+R0416,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,157,Frm.Inv.Cls.SignsSrc,Q S,True,a stronger statement
+R0417,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,158,Frm.Inv.Cls.SignsSrc,P.ok S,True,a stronger statement
+R0418,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,159,Frm.Inv.Cls.SignsSrc,<,≤,a stronger statement
+R0419,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,160,Frm.Inv.Cls.SignsSrc,g < n,True,a stronger statement
+R0420,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,161,Frm.Inv.Cls.SignsStd,Q S,True,a stronger statement
+R0421,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,162,Frm.Inv.Cls.SignsStd,P.ok S,True,a stronger statement
+R0422,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,163,Frm.Inv.Cls.SignsStd,<,≤,a stronger statement
+R0423,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,164,Frm.Inv.Cls.SignsStd,g < n,True,a stronger statement
+R0424,S155,000010-single-framework,000010-single-framework/lean/survivors.txt,165,Frm.Inv.OnStd,true,false,"a stronger statement, false for an allowed set with no honest member; the claims that conclude OnStd refuse it"
+R0425,S021,000010-single-framework,000010-single-framework/lean/survivors.txt,166,Frm.Inv.Plain.Secure,≤,<,a stronger statement
+R0426,S156,000010-single-framework,000010-single-framework/lean/survivors.txt,167,Frm.Inv.Plain.Secure,true,false,"a weaker statement, which claims.lock refuses; an adversary can leave out the approvals of an input that not all honest members approve"
+R0427,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,168,Frm.Inv.bbFullRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0428,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,169,Frm.Inv.bbFullRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0429,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,170,Frm.Inv.bbFullRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0430,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,171,Frm.Inv.bbFullRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0431,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,172,Frm.Inv.bbFullRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0432,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,173,Frm.Inv.bbFullRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0433,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,174,Frm.Inv.bbRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0434,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,175,Frm.Inv.bbRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0435,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,176,Frm.Inv.bbRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0436,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,177,Frm.Inv.bbsInvRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0437,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,178,Frm.Inv.bbsInvRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0438,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,179,Frm.Inv.bbsInvRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0439,S056,000010-single-framework,000010-single-framework/lean/survivors.txt,180,Frm.Inv.bbsOne,0,1,the map of this class does not read the key record
+R0440,S056,000010-single-framework,000010-single-framework/lean/survivors.txt,181,Frm.Inv.bbsOne,0,1,the map of this class does not read the key record
+R0441,S056,000010-single-framework,000010-single-framework/lean/survivors.txt,182,Frm.Inv.bbsOne,0,1,the map of this class does not read the key record
+R0442,S157,000010-single-framework,000010-single-framework/lean/survivors.txt,183,Frm.Inv.bbsOut,0,1,a default for lists of other lengths; sessions of these classes open one or two values
+R0443,S158,000010-single-framework,000010-single-framework/lean/survivors.txt,184,Frm.Inv.bbsP,0,1,form does not read its first value
+R0444,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,185,Frm.Inv.bbsPlusRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0445,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,186,Frm.Inv.bbsPlusRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0446,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,187,Frm.Inv.bbsPlusRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0447,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,188,Frm.Inv.bbsPlusRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0448,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,189,Frm.Inv.bbsPlusRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0449,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,190,Frm.Inv.bbsRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0450,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,191,Frm.Inv.bbsRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0451,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,192,Frm.Inv.bbsRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0452,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,193,Frm.Inv.bbsRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0453,S028,000010-single-framework,000010-single-framework/lean/survivors.txt,194,Frm.Inv.curve_numbers,*,+,"another statement about these numbers, which also holds"
+R0454,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,195,Frm.Inv.curve_numbers,2,3,"a weaker statement, which claims.lock refuses"
+R0455,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,196,Frm.Inv.curve_numbers,*,+,"a weaker statement, which claims.lock refuses"
+R0456,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,197,Frm.Inv.curve_numbers,⁻¹,,"a weaker statement, which claims.lock refuses"
+R0457,S028,000010-single-framework,000010-single-framework/lean/survivors.txt,198,Frm.Inv.curve_numbers,1,0,"another statement about these numbers, which also holds"
+R0458,S028,000010-single-framework,000010-single-framework/lean/survivors.txt,199,Frm.Inv.curve_numbers,1,2,"another statement about these numbers, which also holds"
+R0459,S028,000010-single-framework,000010-single-framework/lean/survivors.txt,200,Frm.Inv.curve_numbers,-,+,"another statement about these numbers, which also holds"
+R0460,S028,000010-single-framework,000010-single-framework/lean/survivors.txt,201,Frm.Inv.curve_numbers,.1,.2,"another statement about these numbers, which also holds"
+R0461,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,202,Frm.Inv.curve_numbers,<,≤,"a weaker statement, which claims.lock refuses"
+R0462,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,203,Frm.Inv.curve_numbers,254,255,"a weaker statement, which claims.lock refuses"
+R0463,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,204,Frm.Inv.curve_numbers,2,3,"a weaker statement, which claims.lock refuses"
+R0464,S028,000010-single-framework,000010-single-framework/lean/survivors.txt,205,Frm.Inv.curve_numbers,*,+,"another statement about these numbers, which also holds"
+R0465,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,206,Frm.Inv.curve_numbers,2 * ceilDiv c.2 c.1 = 4,True,"a weaker statement, which claims.lock refuses"
+R0466,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,207,Frm.Inv.curve_numbers,1 / 2 ^ 254 < ((c.1 - 1 : Nat) : Rat)⁻¹ * (2 * ceilDiv c.2 c.1 : Nat),True,"a weaker statement, which claims.lock refuses"
+R0467,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,208,Frm.Inv.curve_numbers,1,0,"a weaker statement, which claims.lock refuses"
+R0468,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,209,Frm.Inv.ecdsaRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0469,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,210,Frm.Inv.ecdsaRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0470,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,211,Frm.Inv.ecdsaRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0471,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,212,Frm.Inv.ecdsaRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0472,S006,000010-single-framework,000010-single-framework/lean/survivors.txt,213,Frm.Inv.ecdsaRound,0,1,a default value for rounds that are not run: calls on a round read it only below n
+R0473,S159,000010-single-framework,000010-single-framework/lean/survivors.txt,214,Frm.Key.Ecdsa.tweak,false,true,"the test is applied to the public data of record 0, which are a key"
+R0474,S160,000010-single-framework,000010-single-framework/lean/survivors.txt,215,Frm.Key.above,true,false,up does not read its first argument at records other than 0
+R0475,S013,000010-single-framework,000010-single-framework/lean/survivors.txt,216,Frm.Key.bls_derived_cma,0,1,"the source has no presignature, so none is drawn"
+R0476,S081,000010-single-framework,000010-single-framework/lean/survivors.txt,217,Frm.Key.poolCoins,1,0,"the first case takes record 0, so both patterns match the same records"
+R0477,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,218,Frm.Key.poolDealer,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0478,S081,000010-single-framework,000010-single-framework/lean/survivors.txt,219,Frm.Key.poolLaw,1,0,"the first case takes record 0, so both patterns match the same records"
+R0479,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,220,Frm.Key.pool_deals,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0480,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,221,Frm.Key.pool_dealt,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0481,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,222,Frm.Key.pool_dealt,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0482,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,223,Frm.Key.pool_mac_dealt,j,i,"a weaker statement, which claims.lock refuses"
+R0483,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,224,Frm.Key.pool_mac_dealt,i,j,"a weaker statement, which claims.lock refuses"
+R0484,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,225,Frm.Key.pool_schnorr_dealt,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0485,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,226,Frm.Key.pool_schnorr_dealt,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0486,S161,000010-single-framework,000010-single-framework/lean/survivors.txt,227,Frm.Key.pool_secure,x0,x,the public key does not depend on the default value
+R0487,S162,000010-single-framework,000010-single-framework/lean/survivors.txt,228,Frm.Key.shiftBy,0 ∈ r.G,True,"only linear maps are opened, and one that does not read record 0 gives 0 here"
+R0488,S163,000010-single-framework,000010-single-framework/lean/survivors.txt,229,Frm.Key.sigma_derived_ko,.2,.1,the simulator does not read the input
+R0489,S082,000010-single-framework,000010-single-framework/lean/survivors.txt,230,Frm.Key.simAff,false,true,the box answers allow with a bit
+R0490,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,231,Frm.Key.simStep,nw i = false,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0491,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,232,Frm.Key.simStep,nw,cor,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0492,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,233,Frm.Key.simStep,nw i = false,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0493,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,234,Frm.Key.simStep,nw,cor,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0494,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,235,Frm.Key.simStep,cor i = false,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0495,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,236,Frm.Key.simStep,false,true,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0496,S057,000010-single-framework,000010-single-framework/lean/survivors.txt,237,Frm.Late.Counts,P,P',P and P' have the same corrupt parties
+R0497,S057,000010-single-framework,000010-single-framework/lean/survivors.txt,238,Frm.Late.Counts,P,P',P and P' have the same corrupt parties
+R0498,S057,000010-single-framework,000010-single-framework/lean/survivors.txt,239,Frm.Late.Counts,P,P',P and P' have the same corrupt parties
+R0499,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,240,Frm.Late.Sum.ordinary_realizes,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0500,S164,000010-single-framework,000010-single-framework/lean/survivors.txt,241,Frm.Late.party,m,m',"a session waits under the name of its own input: on a one-time slot the name ignores the input, and on a reusable slot m' = m"
+R0501,S165,000010-single-framework,000010-single-framework/lean/survivors.txt,242,Frm.Lss.relayStep,0,1,"a default for a set with no honest member, which the statements on delivery exclude"
+R0502,S166,000010-single-framework,000010-single-framework/lean/survivors.txt,243,Frm.Lss.shamir_parity,inv,pt,the code does not depend on the inverses
+R0503,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,244,Frm.Mac.Vs.belowO,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0504,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,245,Frm.Mac.Vs.belowO,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0505,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,246,Frm.Mac.Vs.belowO,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0506,S038,000010-single-framework,000010-single-framework/lean/survivors.txt,247,Frm.Mac.Vs.belowO,pt,inv,"this layer takes no openings, and the pieces read of this sharing only which rows a party holds"
+R0507,S038,000010-single-framework,000010-single-framework/lean/survivors.txt,248,Frm.Mac.Vs.belowO,f,lam,"this layer takes no openings, and the pieces read of this sharing only which rows a party holds"
+R0508,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,249,Frm.Mac.Vs.belowP,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0509,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,250,Frm.Mac.Vs.belowP,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0510,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,251,Frm.Mac.Vs.belowP,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0511,S038,000010-single-framework,000010-single-framework/lean/survivors.txt,252,Frm.Mac.Vs.belowP,pt,inv,"this layer takes no openings, and the pieces read of this sharing only which rows a party holds"
+R0512,S038,000010-single-framework,000010-single-framework/lean/survivors.txt,253,Frm.Mac.Vs.belowP,f,lam,"this layer takes no openings, and the pieces read of this sharing only which rows a party holds"
+R0513,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,254,Frm.Mac.Vs.mix_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0514,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,255,Frm.Mac.Vs.mixed,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0515,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,256,Frm.Mac.Vs.mixed,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0516,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,257,Frm.Mac.Vs.mixed,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0517,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,258,Frm.Mac.Vs.ordinaryVs,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0518,S083,000010-single-framework,000010-single-framework/lean/survivors.txt,259,Frm.Mac.Vs.partiesU,1,0,"honest calls do not read the counter, and it is dropped"
+R0519,S083,000010-single-framework,000010-single-framework/lean/survivors.txt,260,Frm.Mac.Vs.partiesU,1,2,"honest calls do not read the counter, and it is dropped"
+R0520,S039,000010-single-framework,000010-single-framework/lean/survivors.txt,261,Frm.Mac.Vs.partiesU,1,0,"the cap enters only the first state of the capped parties, which is not used"
+R0521,S039,000010-single-framework,000010-single-framework/lean/survivors.txt,262,Frm.Mac.Vs.partiesU,1,2,"the cap enters only the first state of the capped parties, which is not used"
+R0522,S039,000010-single-framework,000010-single-framework/lean/survivors.txt,263,Frm.Mac.Vs.partiesU,1,0,"the cap enters only the first state of the capped parties, which is not used"
+R0523,S039,000010-single-framework,000010-single-framework/lean/survivors.txt,264,Frm.Mac.Vs.partiesU,1,2,"the cap enters only the first state of the capped parties, which is not used"
+R0524,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,265,Frm.Mac.Vs.schnorr_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0525,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,266,Frm.Mac.Vs.simBelow,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0526,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,267,Frm.Mac.Vs.simBelow,inv,pt,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0527,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,268,Frm.Mac.Vs.simMixed,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0528,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,269,Frm.Mac.Vs.simVsums,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0529,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,270,Frm.Mac.Vs.simVsums,inv,pt,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0530,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,271,Frm.Mac.Vs.step,inl,inr,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0531,S167,000010-single-framework,000010-single-framework/lean/survivors.txt,272,Frm.Mac.Vs.twoOrdinary,1,2,"the source has m + 1 records, and a request for another one fails when the records are read"
+R0532,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,273,Frm.Mac.Vs.twoSimO,1,0,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0533,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,274,Frm.Mac.Vs.twoSimO,1,2,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0534,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,275,Frm.Mac.Vs.twoSimO,+,-,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0535,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,276,Frm.Mac.Vs.twoSimO,n,f,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0536,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,277,Frm.Mac.Vs.twoSimO,inv,pt,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0537,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,278,Frm.Mac.Vs.twoSimO,pt,inv,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0538,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,279,Frm.Mac.Vs.twoSimO,f,n,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0539,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,280,Frm.Mac.Vs.vsum_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0540,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,281,Frm.Mac.Vs.vsums_le,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0541,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,282,Frm.Mac.last_dealer_field,⁻¹,,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0542,S040,000010-single-framework,000010-single-framework/lean/survivors.txt,283,Frm.Mac.last_dealer_field,0,1,"degree, rows and list of corrupt members of this sharing are the same for all committee numbers"
+R0543,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,284,Frm.Mac.mac_dealer_field,⁻¹,,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0544,S040,000010-single-framework,000010-single-framework/lean/survivors.txt,285,Frm.Mac.mac_dealer_field,0,1,"degree, rows and list of corrupt members of this sharing are the same for all committee numbers"
+R0545,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,286,Frm.Mac.openings,⁻¹,,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0546,S168,000010-single-framework,000010-single-framework/lean/survivors.txt,287,Frm.Mac.relay,cor j,False,"only honest parties leave tags, so a corrupt party has posted nothing"
+R0547,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,288,Frm.Mac.shamirDealer,⁻¹,,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0548,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,289,Frm.Mac.simOpenings,f,lam,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0549,S084,000010-single-framework,000010-single-framework/lean/survivors.txt,290,Frm.Oil.upper,a,b,a = b in this case
+R0550,S084,000010-single-framework,000010-single-framework/lean/survivors.txt,291,Frm.Oil.upper,a,b,a = b in this case
+R0551,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,292,Frm.Pre.Lms.cover_one,h,v,"a weaker statement, which claims.lock refuses"
+R0552,S169,000010-single-framework,000010-single-framework/lean/survivors.txt,293,Frm.Pre.Lms.sel,1,2,the first counter is always admissible
+R0553,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,294,Frm.Pre.replay,vs ++ [v],[v] ++ vs,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0554,S170,000010-single-framework,000010-single-framework/lean/survivors.txt,295,Frm.Pub.bbsV,0,1,"every slot is published, so a party holds it only with its opened value and the default is not read"
+R0555,S082,000010-single-framework,000010-single-framework/lean/survivors.txt,296,Frm.Pub.simNarrow,false,true,the box answers allow with a bit
+R0556,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,297,Frm.Pub.simSeed,even g = true,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0557,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,298,Frm.Pub.simSeed,<,≤,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0558,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,299,Frm.Pub.simSeed,g < n,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0559,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,300,Frm.Pub.step,B.adm (Z.D g) φ,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0560,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,301,Frm.Quo.step,cor i = false,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0561,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,302,Frm.Sec.elgamal_bare,∨,∧,"a weaker statement, which claims.lock refuses"
+R0562,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,303,Frm.Sec.elgamal_bare,True,False,"a weaker statement, which claims.lock refuses"
+R0563,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,304,Frm.Sec.elgamal_secret,∨,∧,"a weaker statement, which claims.lock refuses"
+R0564,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,305,Frm.Sec.elgamal_secret,True,False,"a weaker statement, which claims.lock refuses"
+R0565,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,306,Frm.Sig.implB,d,e,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0566,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,307,Frm.Sig.implB,e,d,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0567,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,308,Frm.Sig.schnorr_offset,65,64,"a weaker statement, which claims.lock refuses"
+R0568,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,309,Frm.Sig.schnorr_offset,^,*,"a weaker statement, which claims.lock refuses"
+R0569,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,310,Frm.Sig.schnorr_offset,2,1,"a weaker statement, which claims.lock refuses"
+R0570,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,311,Frm.Sig.schnorr_offset,128,127,"a weaker statement, which claims.lock refuses"
+R0571,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,312,Frm.Sig.schnorr_offset,^,*,"a weaker statement, which claims.lock refuses"
+R0572,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,313,Frm.Sig.schnorr_offset,2,1,"a weaker statement, which claims.lock refuses"
+R0573,S171,000010-single-framework,000010-single-framework/lean/survivors.txt,314,Frm.Sig.seeded,W,W',W = W' in this case
+R0574,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,315,Frm.Std.replay,vs ++ [v],[v] ++ vs,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0575,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,316,Frm.Std.simE,m',m,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0576,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,317,Frm.Std.simE,m,m',"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0577,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,318,Frm.Std.simE,m',m,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0578,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,319,Frm.Std.simE,m,m',"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0579,S172,000010-single-framework,000010-single-framework/lean/survivors.txt,320,Frm.Std.two,1,0,"the first case takes 0, so the function is the same"
+R0580,S008,000010-single-framework,000010-single-framework/lean/survivors.txt,321,Frm.Sum.finFun,0,1,"the definition has to meet the laws of its type, and their proof fails"
+R0581,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,322,Frm.Sum.gatePair_ordinary,inv,pt,the weights do not depend on the inverses
+R0582,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,323,Frm.Sum.gatePair_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0583,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,324,Frm.Sum.gatePair_ordinary,inv,pt,the weights do not depend on the inverses
+R0584,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,325,Frm.Sum.gatePair_ordinary,inv,pt,the pieces read of this sharing only which rows a party holds
+R0585,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,326,Frm.Sum.gatePair_ordinary,pt,inv,the pieces read of this sharing only which rows a party holds
+R0586,S055,000010-single-framework,000010-single-framework/lean/survivors.txt,327,Frm.Sum.prod_onceAll,False,True,the allowed sets of these parameters are not read here
+R0587,S055,000010-single-framework,000010-single-framework/lean/survivors.txt,328,Frm.Sum.prod_onceAll,False,True,the allowed sets of these parameters are not read here
+R0588,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,329,Frm.Sum.quadPair_ordinary,inv,pt,the weights do not depend on the inverses
+R0589,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,330,Frm.Sum.quadPair_ordinary,inv,pt,the pieces read of this sharing only which rows a party holds
+R0590,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,331,Frm.Sum.quadPair_ordinary,pt,inv,the pieces read of this sharing only which rows a party holds
+R0591,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,332,Frm.Sum.quadPair_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0592,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,333,Frm.Sum.quadPair_ordinary,inv,pt,the weights do not depend on the inverses
+R0593,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,334,Frm.Sum.quadPair_ordinary,inv,pt,the pieces read of this sharing only which rows a party holds
+R0594,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,335,Frm.Sum.quadPair_ordinary,pt,inv,the pieces read of this sharing only which rows a party holds
+R0595,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,336,Frm.Sum.schnorr_gated,j,i,"a weaker statement, which claims.lock refuses"
+R0596,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,337,Frm.Sum.schnorr_gated,i,j,"a weaker statement, which claims.lock refuses"
+R0597,S173,000010-single-framework,000010-single-framework/lean/survivors.txt,338,Frm.Sum.seedLayer,inv,pt,"the dealer reads the rows and the matrix of the sharing, not the inverses"
+R0598,S174,000010-single-framework,000010-single-framework/lean/survivors.txt,339,Frm.Sum.seedLayer,inv,pt,"the parties read of this sharing only which rows they hold, which does not depend on the inverses"
+R0599,S175,000010-single-framework,000010-single-framework/lean/survivors.txt,340,Frm.Sum.seedLayer,pt,inv,"the parties read of this sharing only which rows they hold, which does not depend on the points"
+R0600,S176,000010-single-framework,000010-single-framework/lean/survivors.txt,341,Frm.Sum.seedSim,n,deg,the field born does not depend on the number of records
+R0601,S177,000010-single-framework,000010-single-framework/lean/survivors.txt,342,Frm.Sum.seedSim,inv,pt,"locP reads of this sharing only which rows a party holds, which does not depend on the inverses"
+R0602,S178,000010-single-framework,000010-single-framework/lean/survivors.txt,343,Frm.Sum.seedSim,pt,inv,"locP reads of this sharing only which rows a party holds, which does not depend on the points"
+R0603,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,344,Frm.Sum.seedSim,inv,pt,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0604,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,345,Frm.Sum.simT,l.ok,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0605,S002,000010-single-framework,000010-single-framework/lean/survivors.txt,346,Frm.Sum.simT,l.ok,True,"it lies in a simulator or reduction, where a change can make a bound false but not weaker"
+R0606,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,347,Frm.Sum.sumsPair_ordinary,inv,pt,the weights do not depend on the inverses
+R0607,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,348,Frm.Sum.sumsPair_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0608,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,349,Frm.Sum.sumsPair_ordinary,inv,pt,the weights do not depend on the inverses
+R0609,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,350,Frm.Sum.sumsPair_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0610,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,351,Frm.Sum.vec_gate_ordinary,inv,pt,the weights do not depend on the inverses
+R0611,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,352,Frm.Sum.vec_gate_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0612,S016,000010-single-framework,000010-single-framework/lean/survivors.txt,353,Frm.Sum.vec_gate_ordinary,inv,pt,the weights do not depend on the inverses
+R0613,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,354,Frm.Sum.vec_gate_ordinary,inv,pt,the pieces read of this sharing only which rows a party holds
+R0614,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,355,Frm.Sum.vec_gate_ordinary,pt,inv,the pieces read of this sharing only which rows a party holds
+R0615,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,356,Frm.Sum.vec_gate_ordinary,f,N,the pieces read of this sharing only which rows a party holds
+R0616,S014,000010-single-framework,000010-single-framework/lean/survivors.txt,357,Frm.Sum.vec_gate_ordinary,f,n,the pieces read of this sharing only which rows a party holds
+R0617,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,358,Frm.Tag.lastMac_ordinary,⁻¹,,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0618,S040,000010-single-framework,000010-single-framework/lean/survivors.txt,359,Frm.Tag.lastMac_ordinary,0,1,"degree, rows and list of corrupt members of this sharing are the same for all committee numbers"
+R0619,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,360,Frm.Tag.macOpens_ordinary,⁻¹,,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0620,S040,000010-single-framework,000010-single-framework/lean/survivors.txt,361,Frm.Tag.macOpens_ordinary,0,1,"degree, rows and list of corrupt members of this sharing are the same for all committee numbers"
+R0621,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,362,Frm.Tag.opens_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0622,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,363,Frm.Tag.opens_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0623,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,364,Frm.Tag.pai_tags,f,J,"a weaker statement, which claims.lock refuses"
+R0624,S022,000010-single-framework,000010-single-framework/lean/survivors.txt,365,Frm.Tag.pai_tags,f,c,"the new name is not bound here, so the change renames a variable"
+R0625,S022,000010-single-framework,000010-single-framework/lean/survivors.txt,366,Frm.Tag.pai_tags,f,m,"the new name is not bound here, so the change renames a variable"
+R0626,S022,000010-single-framework,000010-single-framework/lean/survivors.txt,367,Frm.Tag.pai_tags,f,n,"the new name is not bound here, so the change renames a variable"
+R0627,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,368,Frm.Tag.pai_tags,f,t,"a weaker statement, which claims.lock refuses"
+R0628,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,369,Frm.Tag.quorums_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0629,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,370,Frm.Tag.quorums_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0630,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,371,Frm.Tag.rsa_tags,0,1,a default value for records that no map reads
+R0631,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,372,Frm.Tag.rsa_tags,0,1,a default value for records that no map reads
+R0632,S011,000010-single-framework,000010-single-framework/lean/survivors.txt,373,Frm.Tag.rsa_tags,0,1,a default value for records that no map reads
+R0633,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,374,Frm.Tag.rsa_tags,f,J,"a weaker statement, which claims.lock refuses"
+R0634,S022,000010-single-framework,000010-single-framework/lean/survivors.txt,375,Frm.Tag.rsa_tags,f,c,"the new name is not bound here, so the change renames a variable"
+R0635,S022,000010-single-framework,000010-single-framework/lean/survivors.txt,376,Frm.Tag.rsa_tags,f,m,"the new name is not bound here, so the change renames a variable"
+R0636,S022,000010-single-framework,000010-single-framework/lean/survivors.txt,377,Frm.Tag.rsa_tags,f,n,"the new name is not bound here, so the change renames a variable"
+R0637,S004,000010-single-framework,000010-single-framework/lean/survivors.txt,378,Frm.Tag.rsa_tags,f,t,"a weaker statement, which claims.lock refuses"
+R0638,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,379,Frm.Tag.sums,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0639,S003,000010-single-framework,000010-single-framework/lean/survivors.txt,380,Frm.Tag.sums_ordinary,inv,pt,"the inverses enter only with a list of corrupt parties, which is empty here"
+R0640,S179,000010-single-framework,000010-single-framework/lean/survivors.txt,381,Frm.simRun,P.cor i,False,"it lies in a simulator or reduction, where a change can make a bound false but not weaker; in master_at it builds the distinguisher of a premise, which is again a reduction"
+R0641,S030,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,1,Upgrade.Shrincs.Reference.functions,≤,<,"a precondition, which the program never evaluates; the proofs in H_msg and fits_signed fix it"
+R0642,S030,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,2,Upgrade.Shrincs.Reference.functions,≤,≥,"a precondition, which the program never evaluates; the proofs in H_msg and fits_signed fix it"
+R0643,S030,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,3,Upgrade.Shrincs.Reference.functions,+,-,"a precondition, which the program never evaluates; the proofs in H_msg and fits_signed fix it"
+R0644,S030,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,4,Upgrade.Shrincs.Reference.functions,273,272,"a precondition, which the program never evaluates; the proofs in H_msg and fits_signed fix it"
+R0645,S030,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,5,Upgrade.Shrincs.Reference.functions,273,274,"a precondition, which the program never evaluates; the proofs in H_msg and fits_signed fix it"
+R0646,S085,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,6,Upgrade.Shrincs.Reference.leafIndexSize,64,63,the same function: 63 bits take eight bytes too
+R0647,S086,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,7,Upgrade.Shrincs.Reference.fxmssLeaf,0,1,"only for a tree with a leaf or a node where none can stand, which shrincs.py never builds; shrincs_signer fixes the value"
+R0648,S086,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,8,Upgrade.Shrincs.Reference.fxmssNode,0,1,"only for a tree with a leaf or a node where none can stand, which shrincs.py never builds; shrincs_signer fixes the value"
+R0649,S041,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,9,Upgrade.Shrincs.Reference.fxmssNode,2,3,"only at indices of 2^64 or more, which no tree of shrincs.py reaches; shrincs_signer fixes the value"
+R0650,S041,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,10,Upgrade.Shrincs.Reference.fxmssNode,64,65,"only at indices of 2^64 or more, which no tree of shrincs.py reaches; shrincs_signer fixes the value"
+R0651,S041,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,11,Upgrade.Shrincs.Reference.fxmssNode,2,3,"only at indices of 2^64 or more, which no tree of shrincs.py reaches; shrincs_signer fixes the value"
+R0652,S041,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,12,Upgrade.Shrincs.Reference.fxmssNode,64,65,"only at indices of 2^64 or more, which no tree of shrincs.py reaches; shrincs_signer fixes the value"
+R0653,S087,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,13,Upgrade.Shrincs.Reference.signStateless,skPrf,skSeed,the same function: the roots do not depend on the second seed
+R0654,S087,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,14,Upgrade.Shrincs.Reference.signStateful,skPrf,skSeed,the same function: the roots do not depend on the second seed
+R0655,S042,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,15,Upgrade.Shrincs.Reference.signStateful,2,3,"the same function: hGrind reads the counter modulo 2^16, so the first that passes is below 2^16"
+R0656,S180,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,16,Upgrade.Shrincs.Reference.signStateful,16,15,"only if 2^15 counters fail, which has probability below 2^-700; gives_up refuses it"
+R0657,S042,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,17,Upgrade.Shrincs.Reference.signStateful,16,17,"the same function: hGrind reads the counter modulo 2^16, so the first that passes is below 2^16"
+R0658,S088,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,18,Upgrade.Shrincs.Reference.encode,0,1,"only for a stateful signature without a counter, which the verifier refuses and the signer never makes"
+R0659,S031,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,19,Upgrade.Shrincs.Word,2,3,"a wider type, whose further values the program never makes; the proofs fix the width"
+R0660,S031,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,20,Upgrade.Shrincs.Word,128,129,"a wider type, whose further values the program never makes; the proofs fix the width"
+R0661,S032,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,21,Upgrade.Shrincs.Digest,2,1,the test program names the width and no longer compiles
+R0662,S032,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,22,Upgrade.Shrincs.Digest,2,3,the test program names the width and no longer compiles
+R0663,S032,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,23,Upgrade.Shrincs.Digest,^,*,the test program names the width and no longer compiles
+R0664,S032,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,24,Upgrade.Shrincs.Digest,256,255,the test program names the width and no longer compiles
+R0665,S032,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,25,Upgrade.Shrincs.Digest,256,257,the test program names the width and no longer compiles
+R0666,S031,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,26,Upgrade.Shrincs.Tree,2,3,"a wider type, whose further values the program never makes; the proofs fix the width"
+R0667,S031,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,27,Upgrade.Shrincs.Tree,36,37,"a wider type, whose further values the program never makes; the proofs fix the width"
+R0668,S031,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors-vectors.txt,28,Upgrade.Shrincs.Pair,512,513,"a wider type, whose further values the program never makes; the proofs fix the width"
+R0669,S181,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,1,Upgrade.Cover.Nodes,<,≤,"the nodes promise less, so the claims cover more runs, and the proofs still hold"
+R0670,S058,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,2,Upgrade.Shrincs.Pos.rank,15,16,any rank that grows along the hashes gives the same values
+R0671,S058,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,3,Upgrade.Shrincs.Pos.rank,16,17,any rank that grows along the hashes gives the same values
+R0672,S058,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,4,Upgrade.Shrincs.Pos.rank,16,17,any rank that grows along the hashes gives the same values
+R0673,S088,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,5,Upgrade.Shrincs.Reference.encode,0,1,"only for a stateful signature without a counter, which the verifier refuses and the signer never makes"
+R0674,S085,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,6,Upgrade.Shrincs.Reference.leafIndexSize,64,63,the same function: 63 bits take eight bytes too
+R0675,S042,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,7,Upgrade.Shrincs.Reference.signStateful,16,17,"the same function: hGrind reads the counter modulo 2^16, so the first that passes is below 2^16"
+R0676,S042,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,8,Upgrade.Shrincs.Reference.signStateful,2,3,"the same function: hGrind reads the counter modulo 2^16, so the first that passes is below 2^16"
+R0677,S043,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,9,Upgrade.Shrincs.digestPair,16,15,the same function: only the low 9 bits are kept
+R0678,S043,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,10,Upgrade.Shrincs.digestPair,16,17,the same function: only the low 9 bits are kept
+R0679,S043,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,11,Upgrade.Shrincs.digestTree,40,39,the same function: only the low 36 bits are kept
+R0680,S043,000011-bitcoin-upgrade,000011-bitcoin-upgrade/lean/survivors.txt,12,Upgrade.Shrincs.digestTree,40,41,the same function: only the low 36 bits are kept
+R0681,S044,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,2,PolyMultLevels.basic_powers_form,k,w,"limit: the proof applies one lemma, whose hypothesis no longer fits, and Lean runs out of steps while it compares the two"
+R0682,S044,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,3,PolyMultLevels.compiler_rbr_knowledge,k,As,"limit: the proof applies one lemma, whose hypothesis no longer fits, and Lean runs out of steps while it compares the two"
+R0683,S044,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,4,PolyMultLevels.compiler_rbr_knowledge,k,r,"limit: the proof applies one lemma, whose hypothesis no longer fits, and Lean runs out of steps while it compares the two"
+R0684,S044,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,5,PolyMultLevels.noninteractive_arg,εq,ε₁,"limit: the proof applies one lemma, whose hypothesis no longer fits, and Lean runs out of steps while it compares the two"
+R0685,S182,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,6,ByteValidator.vk,3,4,equivalent: the result is cut to 47 bytes
+R0686,S089,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,7,BlakeCompression.IV,32,31,"limit: the constant has another width, and Lean runs out of time on the list"
+R0687,S183,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,8,TowerProofs.BlakeCipher.b3,32,33,equivalent on messages below 2^32 chunks: the number bounds the height of the tree
+R0688,S184,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,9,LoggedLedger.r31_60_1b,99,100,"a free choice of the analysis, which the bound does not mention; the row is certified with the other value too"
+R0689,S185,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,10,ByteValidator.lane,8,9,equivalent: the added byte lies above the 64 bits of a lane
+R0690,S186,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,11,ByteValidator.F.mul,128,129,equivalent: bit 128 is 0
+R0691,S187,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,12,ByteValidator.RC,1600,1601,equivalent: both widths give lanes of 64 bits
+R0692,S188,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,13,ByteValidator.RC,64,65,equivalent: the added bit lies above the 64 bits of a lane
+R0693,S189,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,14,ByteValidator.St.arr,!,,equivalent: the index is below 25
+R0694,S190,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,15,ByteValidator.sponge,/,*,"limit: the vector needs 39,305 calls of the permutation, and its run does not end in time; xof_bit fails"
+R0695,S090,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,16,ReadStatement.keyOf,54,53,equivalent on files below 2^53 chunks: the number bounds the height of the tree
+R0696,S090,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,17,ReadStatement.keyOf,54,55,equivalent on files below 2^53 chunks: the number bounds the height of the tree
+R0697,S191,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,18,Words.shake256,64,65,equivalent: the added bit lies above the 64 bits of a word
+R0698,S059,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,19,TerminalVerifier.g2,0,1,untested: no vector reads the upper eight words; g2_eq_fast fails
+R0699,S059,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,20,TerminalVerifier.g2,0,1,untested: no vector reads the upper eight words; g2_eq_fast fails
+R0700,S059,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,21,TerminalVerifier.g2,0,1,untested: no vector reads the upper eight words; g2_eq_fast fails
+R0701,S192,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,22,TowerProofs.SlotProgramsModel.mkIn,0,1,equivalent unless the list is empty; symI_ok fails
+R0702,S089,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,23,BlakeCompression.IV,32,33,"limit: the constant has another width, and Lean runs out of time on the list"
+R0703,S193,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,24,HashVectors.childKeyed,0,1,equivalent: the default is not read
+R0704,S194,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,25,CompiledCircuits.FrameRows.kx,16,17,"equivalent on the lengths at which the function is BLAKE3, 9 to 16 and 129 to 256 words"
+R0705,S195,000012-pq-zcash,000012-pq-zcash/lean/survivors.txt,26,SpendWindowRules.turbo,256,257,"equivalent: 256 gives the byte 0, which is no separator"
+R0706,S196,000013-pq-vrf,000013-pq-vrf/lean/survivors.txt,2,Vrf.Transparency.Theorem3Figure,≤,<,leaves out only the end point εs = 0
+R0707,S197,000013-pq-vrf,000013-pq-vrf/lean/survivors.txt,3,Vrf.Qrom.Normal.Stored,false,true,the marked calls are the same for both values
+R0708,S091,000013-pq-vrf,000013-pq-vrf/lean/survivors.txt,4,VrfRefine.RotatableHash.shake,8,7,"more bytes are read, and those past the first cap bits are cut off"
+R0709,S091,000013-pq-vrf,000013-pq-vrf/lean/survivors.txt,5,VrfRefine.RotatableHash.shake,/,*,"more bytes are read, and those past the first cap bits are cut off"
+R0710,S092,000013-pq-vrf,000013-pq-vrf/lean/survivors.txt,6,VrfRefine.TableVrf.Pins.games,2,3,"Lean meets a limit in the old proof, which is thus neither accepted nor refused"
+R0711,S198,000013-pq-vrf,000013-pq-vrf/lean/survivors.txt,7,VrfRefine.Primitives.Lawful,b.val < 64,True,"the lanes of machine words meet the law at every amount of rotation, and the permutation rotates by less than 64"
+R0712,S092,000013-pq-vrf,000013-pq-vrf/lean/survivors.txt,8,VrfRefine.AsconRingRaw.Secret,false,true,"Lean meets a limit in the old proof, which is thus neither accepted nor refused"
+R0713,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,2,HashToGroup.SQRT,1,2,the same exponent for p ≡ 3 mod 4
+R0714,S093,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,3,HashToGroup.formC,1,2,"the same values: 2 is a square for p ≡ 7 mod 8, and 1/D is not used at r = 0"
+R0715,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,4,HashToGroup.formC,3,2,the same exponent for p ≡ 3 mod 4
+R0716,S093,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,5,HashToGroup.formAC,1,2,"the same values: 2 is a square for p ≡ 7 mod 8, and 1/D is not used at r = 0"
+R0717,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,6,HashToGroup.formAC,3,2,the same exponent for p ≡ 3 mod 4
+R0718,S060,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,7,HashToGroup.formC',1,0,"the same values: then D = 0 at s = 0, where good is true, IS_SQUARE(0) is true and 1/r is not used"
+R0719,S094,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,8,HashToGroup.formC',1,2,"the same values: the substitute enters D as a square, and 1/r is not used at r = 0"
+R0720,S094,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,9,HashToGroup.formC',1,2,"the same values: the substitute enters D as a square, and 1/r is not used at r = 0"
+R0721,S060,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,10,HashToGroup.formC',0,1,"the same values: then D = 0 at s = 0, where good is true, IS_SQUARE(0) is true and 1/r is not used"
+R0722,S060,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,11,HashToGroup.formC',s₁,s,"the same values: then D = 0 at s = 0, where good is true, IS_SQUARE(0) is true and 1/r is not used"
+R0723,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,12,HashToGroup.FourthRoot.SQRT2,1,2,the same exponent for p ≡ 3 mod 4
+R0724,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,13,HashToGroup.FourthRoot.ROOT,7,6,the same exponent for p ≡ 7 mod 8
+R0725,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,14,HashToGroup.ICART,-,+,the same exponent for p ≡ 2 mod 3
+R0726,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,15,HashToGroup.ICART,1,0,the same exponent for p ≡ 2 mod 3
+R0727,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,16,HashToGroup.SixthRoot.points,1,2,the same exponent for p ≡ 11 mod 12
+R0728,S199,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,17,HashToGroup.Baseline.Swift.Valid,"∀ x, c.g x * c.derivative x ^ 2 = c.image x ^ 3 - 3 * 5 ^ 4 * c.image x * c.K x ^ 4 + 5 ^ 6 * E.b * c.K x ^ 6",True,"only this condition names the curve, so Valid loses that argument and its witnesses are no longer well formed"
+R0729,S095,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,18,HashToGroup.Code.Build.Affine,0,1,the same values: this coordinate of the default is not read
+R0730,S095,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,19,HashToGroup.Code.Build.Affine,0,1,the same values: this coordinate of the default is not read
+R0731,S200,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,20,HashToGroup.Code.Build.Affine,=,≠,"mutants.txt has this change as ""affine: another x"", with a proof that a witness becomes false"
+R0732,S201,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,21,HashToGroup.Code.Build.Affine,∧,∨,"mutants.txt has this change as ""affine: x suffices"", with a proof that a witness becomes false"
+R0733,S202,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,22,HashToGroup.Code.Build.Affine,∧,∨,"mutants.txt has this change as ""affine: the output is not read"", with a proof that a witness becomes false"
+R0734,S203,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,23,HashToGroup.Code.Fit,∈,∉,"mutants.txt has this change as ""Fit: the other routines"", with a proof that a witness becomes false"
+R0735,S204,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,24,HashToGroup.Code.Fit,∈,∉,"mutants.txt has this change as ""Fit: the other routines of the runs"", with a proof that a witness becomes false"
+R0736,S205,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,25,HashToGroup.Code.Fit,∈,∉,"mutants.txt has this change as ""Fit: the other runs"", with a proof that a witness becomes false"
+R0737,S206,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,26,HashToGroup.Pad,^,*,"mutants.txt has this change as ""Pad: a product"", which makes a witness false"
+R0738,S207,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,29,HashToGroup.Game.Prog,1,2,a larger universe holds the same programs
+R0739,S208,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,30,HashToGroup.Game.Indifferentiable,∀,∃,"mutants.txt has this change as ""definition: some distinguisher"", with a proof that a witness becomes false"
+R0740,S209,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,31,HashToGroup.Game.Indifferentiable,D.Asks q,False,"mutants.txt has this change as ""definition: no distinguisher"", with a proof that a witness becomes false"
+R0741,S210,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,32,HashToGroup.Game.Indifferentiable,D.Asks q,True,"mutants.txt has this change as ""definition: no budget"", with a proof that a witness becomes false"
+R0742,S211,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,33,HashToGroup.Game.Indifferentiable,advantage f S D ≤ q * ε,True,"mutants.txt has this change as ""definition: no bound"", with a proof that a witness becomes false"
+R0743,S212,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,34,HashToGroup.Game.Indifferentiable,≤,<,"mutants.txt has this change as ""definition: strict"", with a proof that a witness becomes false"
+R0744,S213,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,35,HashToGroup.Game.Indifferentiable,≤,≥,"mutants.txt has this change as ""definition: reversed"", with a proof that a witness becomes false"
+R0745,S214,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,36,HashToGroup.Game.Indifferentiable,*,+,"mutants.txt has this change as ""definition: q + ε"", with a proof that a witness becomes false"
+R0746,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,39,HashToGroup.Claim.AnyPrime.exponents,1,0,the same exponent for p ≡ 3 mod 8
+R0747,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,40,HashToGroup.Claim.AnyPrime.exponents,-,+,the same exponent for p ≡ 3 mod 8
+R0748,S018,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,41,HashToGroup.Claim.AnyPrime.exponents,1,2,the same exponent for p ≡ 7 mod 8
+R0749,S215,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,42,HashToGroup.Claim.on_lines_384,6,7,a weaker bound
+R0750,S096,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,45,HashToGroup.Claim.Code.rfc9380_384,.drop,.take,one half is read twice; Lean refuses the proof at a limit
+R0751,S216,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,46,HashToGroup.Claim.FourthRoot.bias_numbers,E521,E384,the other curve; Lean refuses the proof at a limit
+R0752,S045,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,47,HashToGroup.Claim.FourthRoot.indifferentiable,320,321,another number of tries; Lean refuses the proof at a limit
+R0753,S045,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,48,HashToGroup.Claim.FourthRoot.invert_numbers,320,319,another number of tries; Lean refuses the proof at a limit
+R0754,S217,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,49,HashToGroup.Claim.FourthRoot.invert_numbers,66,67,another length; Lean refuses the proof at a limit
+R0755,S045,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,50,HashToGroup.Claim.indifferentiable_384,256,257,another number of tries; Lean refuses the proof at a limit
+R0756,S045,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,51,HashToGroup.Claim.indifferentiable_521,320,319,another number of tries; Lean refuses the proof at a limit
+R0757,S218,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,52,HashToGroup.Claim.Sums.swu_numbers,E521,E384,ill-formed; Lean refuses the proof at a limit
+R0758,S096,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,53,HashToGroup.Claim.Sums.swu_numbers,.2,.1,one half is read twice; Lean refuses the proof at a limit
+R0759,S097,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,54,HashToGroup.Claim.symbol_frame_521,inv ++ [mask a],[mask a] ++ inv,another order of the results; Lean refuses the proof at a limit
+R0760,S097,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,55,HashToGroup.Claim.symbol_text_521,inv ++ [mask a],[mask a] ++ inv,another order of the results; Lean refuses the proof at a limit
+R0761,S098,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,56,HashToGroup.Claim.FourthRoot.invert_fibre_numbers,320,321,another number of tries; Lean refuses the witness base_points_521 at a limit
+R0762,S219,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,57,HashToGroup.Claim.invert_fibre_numbers,256,257,another number of tries; Lean refuses the witness base_points_384 at a limit
+R0763,S098,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,58,HashToGroup.Claim.invert_fibre_numbers,320,321,another number of tries; Lean refuses the witness base_points_521 at a limit
+R0764,S220,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,59,HashToGroup.Claim.on_lines_521,P.1 = some (P0 E521),True,a weaker bound; Lean refuses the witness base_points_521 at a limit
+R0765,S221,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,60,HashToGroup.Claim.FourthRoot.complete_addition,S,T,a hypothesis on another triple; the module does not end within the limits
+R0766,S099,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,61,HashToGroup.Claim.invert_numbers,256,257,another number of tries; the module does not end within the limits
+R0767,S099,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,62,HashToGroup.Claim.invert_numbers,320,321,another number of tries; the module does not end within the limits
+R0768,S222,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,63,HashToGroup.Claim.neg_t,t,s,another point on the left; the module does not end within the limits
+R0769,S223,000016-fast-hash-to-group-p384-p521,000016-fast-hash-to-group-p384-p521/lean/survivors.txt,64,HashToGroup.Claim.symbol_384,64,65,ill-formed; the module does not end within the limits
+R0770,S224,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,1,Games.N000001.wire_calls,40,41,a larger bound follows from the stated one
+R0771,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,2,Games.N000001.wire_signs,3,4,the proof does not go through: Lean meets a limit while it compares the changed term
+R0772,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,3,Games.N000001.wire_signs,true,false,the proof does not go through: Lean meets a limit while it compares the changed term
+R0773,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,4,Games.N000001.chosen,0,1,the proof does not go through: Lean meets a limit while it compares the changed term
+R0774,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,5,Games.N000001.sisTerm,1048184,1048183,the proof does not go through: Lean meets a limit while it compares the changed term
+R0775,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,6,Games.N000001.sisTerm,1048184,1048185,the proof does not go through: Lean meets a limit while it compares the changed term
+R0776,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,7,Games.N000001.sisTerm,size (centred y.2) ≤ 1048184,True,the proof does not go through: Lean meets a limit while it compares the changed term
+R0777,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,8,Games.N000006.ideal_bound,qs,t,the proof does not go through: Lean meets a limit while it compares the changed term
+R0778,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,9,Games.N000006.ideal_bound,t,q,the proof does not go through: Lean meets a limit while it compares the changed term
+R0779,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,10,Games.N000006.ideal_bound,t,qs,the proof does not go through: Lean meets a limit while it compares the changed term
+R0780,S225,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,11,Games.N000006.wide,false,true,key generation is the same for both ways of signing
+R0781,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,12,Games.N000006.faest'_bound,qs,Q,the proof does not go through: Lean meets a limit while it compares the changed term
+R0782,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,13,Games.N000006.qfaest_bounds,q,qs,the proof does not go through: Lean meets a limit while it compares the changed term
+R0783,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,14,Games.N000006.tight_signing,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0784,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,15,Games.N000006.tight_signing,qs,qp,the proof does not go through: Lean meets a limit while it compares the changed term
+R0785,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,16,Games.N000006.tight_sign_numbers,qs,q,the proof does not go through: Lean meets a limit while it compares the changed term
+R0786,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,17,Games.N000006.tight_sign_ideal,qp,q,the proof does not go through: Lean meets a limit while it compares the changed term
+R0787,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,18,Games.N000006.tight_sign_ideal,qp,q,the proof does not go through: Lean meets a limit while it compares the changed term
+R0788,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,19,Games.N000008.mqom_bound,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0789,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,20,Games.N000008.mqom_bound,qs,qc,the proof does not go through: Lean meets a limit while it compares the changed term
+R0790,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,21,Games.N000008.mqomOne_bound,5,6,the proof does not go through: Lean meets a limit while it compares the changed term
+R0791,S061,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,22,Games.N000008.nma_cost,∧,∨,"a weaker statement, which follows from the stated one"
+R0792,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,23,Games.N000008.advMqUniform_eq,x,x',the proof does not go through: Lean meets a limit while it compares the changed term
+R0793,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,24,Games.N000008.mqom_signer,8,9,the proof does not go through: Lean meets a limit while it compares the changed term
+R0794,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,25,Games.N000008.mqom_signer,qs,qc,the proof does not go through: Lean meets a limit while it compares the changed term
+R0795,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,26,Games.N000008.mqom_signer,qc,qs,the proof does not go through: Lean meets a limit while it compares the changed term
+R0796,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,27,Games.N000008.mqom_signer,4352,4353,the proof does not go through: Lean meets a limit while it compares the changed term
+R0797,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,28,Games.N000008.mqom_signer,qs,qc,the proof does not go through: Lean meets a limit while it compares the changed term
+R0798,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,29,Games.N000008.mqom_signer,2,1,the proof does not go through: Lean meets a limit while it compares the changed term
+R0799,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,30,Games.N000008.mqomOne_signer,4288,4287,the proof does not go through: Lean meets a limit while it compares the changed term
+R0800,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,31,Games.N000008.mqomOne_signer,2,3,the proof does not go through: Lean meets a limit while it compares the changed term
+R0801,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,32,Games.N000008.mqomOne_signer,128,127,the proof does not go through: Lean meets a limit while it compares the changed term
+R0802,S226,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,33,Games.Rational.play_ofDice,false,true,"the value is returned only where a coin stops the judge, which the premise excludes"
+R0803,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,34,Games.VCVio.N000001.stmsis65,724481,724482,the proof does not go through: Lean meets a limit while it compares the changed term
+R0804,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,35,Games.VCVio.N000001.msis65,∧,∨,the proof does not go through: Lean meets a limit while it compares the changed term
+R0805,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,36,Games.VCVio.N000001.msis65,≤,<,the proof does not go through: Lean meets a limit while it compares the changed term
+R0806,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,37,Games.VCVio.N000001.msis65,∧,∨,the proof does not go through: Lean meets a limit while it compares the changed term
+R0807,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,38,Games.VCVio.N000001.msis65,1048184,1048185,the proof does not go through: Lean meets a limit while it compares the changed term
+R0808,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,39,Games.VCVio.N000005.prf_le,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0809,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,40,Games.VCVio.N000006.potluck,false,true,the proof does not go through: Lean meets a limit while it compares the changed term
+R0810,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,41,Games.N000010.bls_ofVCVio,false,true,the proof does not go through: Lean meets a limit while it compares the changed term
+R0811,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,42,Games.N000007.value_le,2,1,the proof does not go through: Lean meets a limit while it compares the changed term
+R0812,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,43,Games.N000007.oneOracle_eq,"(∀ i < 256 * (n + 1), (y i).natAbs ≤ ζ)",True,the proof does not go through: Lean meets a limit while it compares the changed term
+R0813,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,44,Games.N000007.oneOracle_eq,*,+,the proof does not go through: Lean meets a limit while it compares the changed term
+R0814,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,45,Games.N000007.valueP_eq,ENNReal.ofReal (valueP D strong fun pk => ofDice untag (B pk) : ℚ) = ((PMF.uniformOfFintype (Equiv.Perm St)).bind (standard D strong B)) true,True,the proof does not go through: Lean meets a limit while it compares the changed term
+R0815,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,46,Games.Lattice.small,*,+,the proof does not go through: Lean meets a limit while it compares the changed term
+R0816,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,47,Games.Lattice.small,0,1,the proof does not go through: Lean meets a limit while it compares the changed term
+R0817,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,48,Games.N000007.value_ofVCVio,false,true,the proof does not go through: Lean meets a limit while it compares the changed term
+R0818,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,49,Games.N000007.bound_ofVCVio,false,true,the proof does not go through: Lean meets a limit while it compares the changed term
+R0819,S061,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,50,Games.N000007.bound_ofVCVio,∧,∨,"a weaker statement, which follows from the stated one"
+R0820,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,51,Games.Lattice.mlwe_toVCVio,s,s₀,the proof does not go through: Lean meets a limit while it compares the changed term
+R0821,S227,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,52,Games.N000001.quantumGame,0,1,"the oracle answers a query to the XOF with a string, so this branch is not taken"
+R0822,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,53,Games.N000001.mlweq_eq,A₀,A,the proof does not go through: Lean meets a limit while it compares the changed term
+R0823,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,54,Games.N000001.mlweq_eq,s,s₀,the proof does not go through: Lean meets a limit while it compares the changed term
+R0824,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,55,Games.N000012.Multipliers.trees,∈,∉,the proof does not go through: Lean meets a limit while it compares the changed term
+R0825,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,56,Games.N000012.Ledger.stage1,2,1,the proof does not go through: Lean meets a limit while it compares the changed term
+R0826,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,57,Games.N000012.Ledger.stage1,2,3,the proof does not go through: Lean meets a limit while it compares the changed term
+R0827,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,58,Games.N000012.Ledger.stage1,127,126,the proof does not go through: Lean meets a limit while it compares the changed term
+R0828,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,59,Games.N000012.Ledger.stage1,2,1,the proof does not go through: Lean meets a limit while it compares the changed term
+R0829,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,60,Games.N000012.Ledger.stage1,69,68,the proof does not go through: Lean meets a limit while it compares the changed term
+R0830,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,61,Games.N000012.Ledger.stage1,69,70,the proof does not go through: Lean meets a limit while it compares the changed term
+R0831,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,62,Games.N000012.Ledger.both,127,126,the proof does not go through: Lean meets a limit while it compares the changed term
+R0832,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,63,Games.N000012.Ledger.both,2,1,the proof does not go through: Lean meets a limit while it compares the changed term
+R0833,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,64,Games.N000012.Chains.worlds_up,*,+,the proof does not go through: Lean meets a limit while it compares the changed term
+R0834,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,65,Games.N000012.Chains.worlds_back,*,+,the proof does not go through: Lean meets a limit while it compares the changed term
+R0835,S062,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,66,Games.N000012.Chains.sim_cost,1,0,"the simulator makes no classical call, so their weight does not count"
+R0836,S062,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,67,Games.N000012.Chains.sim_cost,1,2,"the simulator makes no classical call, so their weight does not count"
+R0837,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,68,Games.N000012.Chains.indifferentiable,o,J,the proof does not go through: Lean meets a limit while it compares the changed term
+R0838,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,69,Games.N000012.Sponge.worlds_up,*,+,the proof does not go through: Lean meets a limit while it compares the changed term
+R0839,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,70,Games.N000012.Sponge.worlds_back,*,+,the proof does not go through: Lean meets a limit while it compares the changed term
+R0840,S062,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,71,Games.N000012.Sponge.sim_cost,1,0,"the simulator makes no classical call, so their weight does not count"
+R0841,S228,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,72,Games.N000012.Runs.cost_plain,T,n,a special case of the statement
+R0842,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,73,Games.N000012.Wide.bits,75,74,the proof does not go through: Lean meets a limit while it compares the changed term
+R0843,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,74,Games.N000012.Wide.bits,2,3,the proof does not go through: Lean meets a limit while it compares the changed term
+R0844,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,75,Games.N000012.Wide.bits,256,255,the proof does not go through: Lean meets a limit while it compares the changed term
+R0845,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,76,Games.N000012.Wide.bits,256,257,the proof does not go through: Lean meets a limit while it compares the changed term
+R0846,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,77,Games.VCVio.N000012.wide,2,3,the proof does not go through: Lean meets a limit while it compares the changed term
+R0847,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,78,Games.N000012.Privacy.recursive,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0848,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,79,Games.N000012.Privacy.recursive,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0849,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,80,Games.N000012.Privacy.recursive,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0850,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,81,Games.N000012.Privacy.recursive,4,3,the proof does not go through: Lean meets a limit while it compares the changed term
+R0851,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,82,Games.N000012.Privacy.recursive,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0852,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,83,Games.N000012.Privacy.recursive,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0853,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,84,Games.N000012.Privacy.recursive,1,2,the proof does not go through: Lean meets a limit while it compares the changed term
+R0854,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,85,Games.N000012.Privacy.recursive,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0855,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,86,Games.N000012.Privacy.logged,0,1,the proof does not go through: Lean meets a limit while it compares the changed term
+R0856,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,87,Games.N000012.Privacy.logged,5,4,the proof does not go through: Lean meets a limit while it compares the changed term
+R0857,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,88,Games.N000012.Privacy.logged,5,6,the proof does not go through: Lean meets a limit while it compares the changed term
+R0858,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,89,Games.N000012.Privacy.logged,6,7,the proof does not go through: Lean meets a limit while it compares the changed term
+R0859,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,90,Games.N000012.Privacy.logged,2,3,the proof does not go through: Lean meets a limit while it compares the changed term
+R0860,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,91,Games.N000012.Privacy.logged,*,+,the proof does not go through: Lean meets a limit while it compares the changed term
+R0861,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,92,Games.N000012.Privacy.logged,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0862,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,93,Games.N000012.Privacy.logged,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0863,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,94,Games.N000012.Privacy.logged,1,0,the proof does not go through: Lean meets a limit while it compares the changed term
+R0864,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,95,Games.N000012.Privacy.logged,+,-,the proof does not go through: Lean meets a limit while it compares the changed term
+R0865,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,96,Games.N000012.Privacy.logged,12,11,the proof does not go through: Lean meets a limit while it compares the changed term
+R0866,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,97,Games.N000012.Collapsing.keccak,1088,1089,the proof does not go through: Lean meets a limit while it compares the changed term
+R0867,S061,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,98,Games.N000016.up_rename,up (p.rename e back) = (up p).subst fun q => .query (e q) fun a => .pure (back q a),True,"a weaker statement, which follows from the stated one"
+R0868,S001,000222-security-games-against-vcvio,000222-security-games-against-vcvio/survivors.txt,99,Games.N000006.qpre_near,.1,.2,the proof does not go through: Lean meets a limit while it compares the changed term

@@ -149,8 +149,45 @@ the pinned corpus commit.
 
 ---
 
-## 7. Deferred
+## 7. Parallel instances — cite, do not build
 
-- Local LLM cryptographic misuse detection (previous plan) — reusable assets kept
-- Identity / capture-path integrity (face + crypto unification) — researched, not started
-- Face rendering, PAD/MAD, LLM persona imitation — Paper 2+
+The same structure appears in three domains. Naming them strengthens this
+paper's framing at zero scope cost; **building any of them belongs to Paper 2.**
+
+| Domain | The sound part | What it attests to |
+|---|---|---|
+| Formal verification *(this paper)* | the proof machine-checks | possibly the wrong statement |
+| ePassport / Magic Passport | the issuing state's signature is valid | a face matching two people |
+| Capture-path attestation (TEE/WebAuthn) | frames signed inside an enclave | a capture path that may already be compromised |
+| Cryptographic API misuse | AES and RSA are unbroken | code that uses them wrongly |
+
+Each belongs in the introduction or discussion as a **cited parallel**, not as an
+experiment.
+
+### Why capture-path cannot merge into this paper
+
+Shared thesis, nothing else: different data (video streams and browser APIs vs
+711 text justifications already on disk), different method (attack injection and
+detection measurement vs qualitative coding), different discipline (systems
+security vs verification theory). One paper needs one method and one dataset.
+
+### Why it is the natural Paper 2
+
+It **inherits this paper's method**. The W3C/Qualcomm proposal signs camera
+frames inside a TEE. Asking the specification-gap question of that design —
+*what statement is actually being certified, and what would a proof of "this
+frame came from a real camera" rest on?* — is the same research question in a new
+domain. That is a research programme, not scope creep.
+
+---
+
+## 8. Deferred
+
+- Local LLM cryptographic misuse detection (previous plan) — assets kept in `notes/archive-plan-crypto-misuse.md`
+- Identity / capture-path integrity — researched, see §7; Paper 2
+- Face rendering, PAD/MAD, LLM persona imitation — Paper 3+
+
+**Scope discipline:** this project's value depends on being *finishable* — 711
+items, finite, countable. Additions have been proposed repeatedly and each was
+individually reasonable; collectively they are the main risk to completion.
+Record new directions in §7 or §8. Do not add them to the RQs.

@@ -1,0 +1,67 @@
+\section{Introduction}
+\label{sec:intro}
+
+A machine-checked proof answers one question precisely: does this
+implementation satisfy this specification? It is silent on a second question
+that matters just as much: is this the specification we meant?
+
+The distinction is old and widely acknowledged. A proof can be mechanically
+verified and establish the wrong theorem, because a specification that is
+vacuous, weaker than intended, or subtly mis-stated admits proofs just as
+readily as a correct one. The literature calls this the \emph{specification
+gap}. It is cited far more often than it is measured, for a practical reason:
+measuring it requires knowing where a project's automated checks fell silent,
+and projects do not usually publish that.
+
+In December 2026, one did. \corpusname{} is a cryptography corpus of 223 notes
+containing roughly 139{,}000 Lean files, alongside Rust, C, C++, assembly and
+Python implementations. Beyond machine-checked proofs, it ships a verification
+harness that includes mutation testing of its \emph{own specifications}: Lean
+definitions are deliberately corrupted, and the checks are run to see whether
+anything notices. The corpus states the limitation that motivates this
+directly:
+
+\begin{quote}
+``The Lean checks show what a theorem depends on but not whether its statement
+is the right one.''\footnote{\corpusname{} at commit \corpuscommit{},
+\texttt{tools/README.md}.}
+\end{quote}
+
+Where a corrupted definition goes unnoticed, the corpus's own rule is that the
+check \emph{fails} unless the case is recorded with a written reason. The
+result is an unusual artefact: an explicit, public record of the places where
+automated verification stopped being decisive, and of the human arguments
+accepted in its place.
+
+\paragraph{What this paper does.}
+We recover and classify every such justification: \textbf{868} across 17 files
+and 14 notes, reducing to \textbf{228} distinct argument forms. We code them on
+three axes --- the kind of argument, its epistemic status, and whether an
+outside reader can check it --- using a codebook frozen before coding began,
+with a second coder and inter-rater agreement reported per axis.
+
+\paragraph{What this paper does not do.}
+We state this early because it is easy to misread. This is not a vulnerability
+report. Every recorded survivor in the corpus carries a justification; we
+identify none that does not, and we make no claim that any proof in the corpus
+is incorrect. Nor do we adjudicate cryptographic soundness: assessing a
+lattice-security slack argument requires expertise we do not claim, and our
+coding explicitly marks which justifications are outside what we can check. The
+contribution is measurement and taxonomy of accepted reasoning, not criticism of
+the corpus.
+
+\paragraph{Contributions.}
+\begin{itemize}
+  \item The first external audit of a published specification-mutation record,
+        covering 868 justifications over 228 distinct argument forms
+        (\S\ref{sec:results}).
+  \item A frozen, reusable codebook for classifying why an unnoticed
+        specification change was accepted, with reliability figures
+        (\S\ref{sec:method}).
+  \item A measurement of how much accepted justification consists of
+        \emph{admissions} that automated checking could not decide, as opposed
+        to arguments that a change is harmless (\S\ref{sec:results}).
+  \item A per-class analysis of code mutation survival over 137{,}847 mutants,
+        showing that survival concentrates in the classes that remove
+        constant-time machinery (\S\ref{sec:results}).
+\end{itemize}

@@ -1,0 +1,33 @@
+\section{Background}
+\label{sec:background}
+
+\subsection{The specification gap}
+Verification establishes a relation between an implementation and a
+specification. Confidence in the implementation is therefore bounded by
+confidence in the specification, which no proof inside the system can supply.
+Common failure modes include vacuous statements, hypotheses strong enough to
+make a theorem trivial, and definitions that typecheck while modelling
+something other than intended.
+
+\TODO{cite the canonical treatments: specification validation, vacuity
+detection in model checking, proof-engineering surveys}
+
+\subsection{Mutation testing applied to specifications}
+Mutation testing evaluates a test suite by making small changes to a program
+and asking whether the suite notices. A surviving mutant indicates that the
+suite does not constrain the mutated behaviour.
+
+Applied to \emph{specifications} rather than code, the same technique asks
+whether a wrong definition would be caught. A surviving specification mutant is
+therefore evidence about the specification gap itself: a statement was changed,
+and no proof, witness or test vector objected.
+
+\TODO{cite mutation testing foundations, and prior work mutating specifications
+or proofs}
+
+\subsection{Why published survivor records are rare}
+Running specification mutation at scale is expensive, and its output is
+unflattering by construction --- it enumerates where a project's own checks were
+not decisive. Projects that run it rarely publish the survivors, and projects
+that publish verification artefacts rarely run it. The corpus studied here does
+both, which is what makes this audit possible.

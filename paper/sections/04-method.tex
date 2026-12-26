@@ -1,0 +1,56 @@
+\section{Method}
+\label{sec:method}
+
+\subsection{Extraction}
+We parse all 224 mutation records and all 17 justification files, joining each
+recorded survivor to the justification that excuses it. Parsing is read-only
+with respect to the corpus and reproducible from the pinned commit.
+
+Two extraction hazards are worth recording, since both initially produced wrong
+results in our own pipeline. First, notes that are built in parts keep per-part
+justification files (\texttt{survivors-fips.txt}, \texttt{survivors-language.txt},
+\texttt{survivors-vectors.txt}) alongside \texttt{survivors.txt}; matching only
+the latter made 24 justified survivors appear unjustified. Second, records
+contain mathematical Unicode, which must be decoded explicitly.
+
+\subsection{Grouping arguments}
+Justifications restate the same argument about different declarations. We
+therefore abstract dotted identifiers and numeric literals from the reason text,
+yielding an \emph{argument shape}. This reduces 868 justifications to 228
+distinct shapes, of which 129 occur exactly once.
+
+Coding is performed at shape level rather than row level. Identical reason text
+must receive identical codes, so this is a consistency control; it is not a
+sampling shortcut, since every shape is coded.
+
+\subsection{Codebook}
+The codebook was derived from all 228 shapes, frozen, and committed before
+coding began. It defines nine mutually exclusive argument categories
+(\S\ref{sec:results}) and two further axes:
+
+\begin{description}
+  \item[Epistemic status] \textsc{argument} (a positive claim that the mutation
+        is harmless), \textsc{deflection} (another named mechanism refused the
+        change), or \textsc{admission} (the checker could not decide; no claim
+        is made).
+  \item[Checkability] whether an outside reader can verify the claim:
+        \textsc{high}, \textsc{medium}, or \textsc{none}.
+\end{description}
+
+The checkability axis exists to bound the paper's claims. We report findings for
+\textsc{high} and \textsc{medium} justifications and do not adjudicate
+\textsc{none}, which covers arguments requiring provable-security expertise and
+admissions with nothing to check.
+
+\subsection{Reliability}
+A second coder independently codes a random 15\% of shapes, with the seed
+recorded. We report Cohen's $\kappa$ per axis. We treat $\kappa \approx 0.6$ as
+the floor for reporting: below it the codebook is revised, re-frozen, and
+recoded, and unreliable codes are not reported.
+\TODO{report the realised seed, $\kappa$ per axis, and the disagreement log}
+
+\subsection{Pre-registered primary measure}
+The primary result is the proportion of justifications coded \textsc{admission}
+rather than \textsc{argument}. This was fixed before coding, with a first-pass
+estimate from shape frequencies of approximately 12\%, and is reported
+regardless of outcome.

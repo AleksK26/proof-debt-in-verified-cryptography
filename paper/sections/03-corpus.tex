@@ -1,0 +1,54 @@
+\section{The corpus}
+\label{sec:corpus}
+
+We analyse \corpusname{} at commit \corpuscommit{}, released 2026-12-22 and
+dual-licensed MIT / CC0. All claims in this paper are pinned to that commit; the
+corpus is not redistributed with our artefact.
+
+\subsection{Composition}
+The corpus holds 223 notes. By file count it is dominated by Lean
+(139{,}373 files), with Python (9{,}166), Rust (7{,}885), \LaTeX{} (3{,}061),
+C (953) and C++ (456) alongside recorded outputs, certificates and test vectors.
+
+\subsection{The verification harness}
+A shared \texttt{tools/} directory supplies the checks that each note's
+\texttt{check.sh} invokes:
+
+\begin{itemize}
+  \item \texttt{check} --- sanitizers, fuzzing and Miri, which detects undefined
+        behaviour in Rust.
+  \item \texttt{lean} --- which axioms a theorem rests on, whether statements
+        have changed, re-checking with two independent kernels (con-leche and
+        nanoda), and whether a wrong definition would be noticed.
+  \item \texttt{aeneas} --- translation of Rust into Lean, comparing definitions
+        before and after.
+  \item \texttt{mutate} --- mutation testing across Rust, C, C++, assembly and
+        Python.
+  \item \texttt{ct} --- constant-time analysis: whether compiled code leaks
+        secrets through timing, branches, addresses or call residue.
+\end{itemize}
+
+The harness is itself tested: each component ships a \texttt{selftest.sh} that
+plants faults and fails unless the tool rejects them.
+
+\subsection{Two kinds of record}
+Mutation runs are recorded under \texttt{notes/*/results/mutants-*}:
+
+\begin{description}
+  \item[\texttt{record: mutants}] Code mutation. Per-file and per-class tables
+        over test stages, followed by one line per surviving mutant.
+  \item[\texttt{record: lean-mutants}] Specification mutation. One row per
+        corrupted Lean definition, with the outcome and what caught it.
+\end{description}
+
+We parse 224 records in total: 182 code and 42 specification.
+
+\subsection{The acceptance rule}
+The corpus requires that unnoticed changes be justified. Per
+\texttt{tools/lean/README.md}, the \texttt{mutate} check fails if ``a changed
+definition or statement goes unnoticed and \texttt{survivors.txt} does not
+explain it''. Justifications are recorded as
+\emph{declaration, change, reason} triples.
+
+This rule is the reason the corpus is internally consistent, and the reason this
+paper is an audit of \emph{reasoning} rather than a search for defects.

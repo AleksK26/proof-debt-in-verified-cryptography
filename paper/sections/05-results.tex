@@ -1,0 +1,62 @@
+\section{Results}
+\label{sec:results}
+
+All tables in this section are generated directly from the analysis outputs by
+\texttt{src/harness/make\_tables.py}; none are transcribed by hand.
+
+\subsection{Specification mutation outcomes}
+Across 23{,}649 corrupted Lean definitions, most are caught, and by a variety of
+mechanisms (Table~\ref{tab:lean-outcomes}). Of these, 124 survived every check.
+
+\input{tables/lean_outcomes}
+
+\textbf{Every one of the 124 survivors is matched to a written justification;
+none is unaccounted for.} This confirms the corpus satisfies its own acceptance
+rule and fixes the object of study as the justifications themselves.
+
+\subsection{Code mutation survival by class}
+Survival over 137{,}847 code mutants is 6.8\% overall but varies by two orders of
+magnitude across classes (Table~\ref{tab:code-kinds}).
+
+\input{tables/code_kinds}
+
+Two classes are security-relevant by the corpus's own description:
+\texttt{check} disables a refusal, and \texttt{guard} removes a wipe, a value
+barrier, a fence or \texttt{volatile}. The \texttt{guard} class survives at
+18.7\%, the second highest of any class --- roughly 1{,}000 cases in which
+constant-time machinery was removed and the tests did not object. Each such case
+likewise carries a written reason.
+
+\TODO{establish whether guard survival is disproportionate relative to class
+size, and whether survivors concentrate in particular files}
+
+\subsection{The justification corpus}
+\input{tables/justifications_overview}
+
+The distribution is heavy-tailed: the ten most frequent shapes account for
+41.6\% of justifications, while 129 shapes occur exactly once. The single most
+common argument, at 10.1\%, reports that the proof did not complete.
+
+Justifications are also unevenly distributed across notes: one note supplies 380
+of 868 (44\%). We therefore report per-note as well as pooled results
+(Table~\ref{tab:by-note}).
+
+\input{tables/by_note}
+
+\subsection{Argument categories}
+\TODO{table of the nine categories with counts, once the coding pass is
+complete; the category definitions are in the frozen codebook}
+
+\subsection{Primary measure: admissions versus arguments}
+\TODO{the pre-registered headline. Report the \textsc{admission} proportion with
+a confidence interval, pooled and per note, alongside $\kappa$ for this axis}
+
+\subsection{Checkability}
+\TODO{distribution over \textsc{high} / \textsc{medium} / \textsc{none}, and the
+share of the verified surface that an outside reader cannot assess}
+
+\subsection{Hedged justifications}
+The corpus asserts rather than hedges, which makes hedging conspicuous. For
+example, ``the stronger statement \emph{appears to be} true as well'' occurs
+against a flat ``a stronger statement'' elsewhere.
+\TODO{count hedged justifications and report whether they cluster by category}

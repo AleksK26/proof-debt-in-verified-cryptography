@@ -1,0 +1,34 @@
+\section{Related work}
+\label{sec:related}
+
+\paragraph{Specification validity in verification.}
+\TODO{vacuity detection, specification validation, proof engineering surveys,
+and prior work on whether verified artefacts verify the right property}
+
+\paragraph{Mutation testing of proofs and specifications.}
+\TODO{position against prior mutation work; the corpus's own approach appears
+unusually thorough and should be described accurately rather than as novel}
+
+\paragraph{Empirical study of verified cryptography.}
+\TODO{HACL*, Fiat-Crypto, EverCrypt, Jasmin, and their stated specification
+assumptions}
+
+\paragraph{LLM-assisted cryptanalysis and auditing.}
+The corpus studied here is machine-generated, which places it adjacent to a
+growing literature on language models in security analysis. On cryptographic API
+misuse, Xia et al.~\cite{xia2025beyond} find that detection degrades
+substantially from hand-crafted to real-world benchmarks, and report that over
+half of initial model reports are false positives; CRYPTBARA~\cite{cho2025cryptbara}
+reaches 95.4\% F1 on Python misuse with static dependency facts and repeated
+voting. On cryptanalysis proper, frontier models solve classical ciphers while
+scoring approximately zero against AES and RSA~\cite{arxiv2505.24621}, which
+bounds what model assistance can mean: it operates on implementations and
+arguments, not on primitives.
+
+\paragraph{Benchmarks and negative controls.}
+Existing cryptographic misuse benchmarks test detection on vulnerable code.
+Frantz et al.~\cite{frantz2024pycryptobench} include benign cases, but those
+contain no cryptography at all, so every evaluated tool scores perfectly on
+them. Correct cryptography that a detector must recognise as correct is, to our
+knowledge, absent from public benchmarks --- an observation we note here and
+leave to future work.

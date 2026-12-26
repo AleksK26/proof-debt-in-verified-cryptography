@@ -1,0 +1,159 @@
+% Bibliography
+%
+% VERIFICATION STATUS. Entries marked [VERIFIED] were checked against the actual
+% PDF, which is in data/raw/papers/. Entries marked [UNVERIFIED] were assembled
+% from search results and metadata; authors, page numbers, venue and year must be
+% confirmed against the primary source before submission. Do not submit with any
+% [UNVERIFIED] marker remaining.
+
+% ---------------------------------------------------------------- the artefact
+
+@misc{cryptonotes2026,
+  author       = {{Anthropic}},
+  title        = {crypto-notes},
+  year         = {2026},
+  howpublished = {\url{https://github.com/anthropics/crypto-notes}},
+  note         = {Commit a9d52cd52f439085d5bcb306a8c318cd258878e9,
+                  released 2026-12-22. Dual-licensed MIT / CC0},
+}
+
+% ------------------------------------------------- cryptographic API misuse
+
+% [VERIFIED] Read in full; note the venue is Proc. ACM Softw. Eng. (ISSTA),
+% NOT ACM TOSEM as some indexes report.
+@article{xia2025beyond,
+  author    = {Xia, Yifan and Xie, Zichen and Liu, Peiyu and Lu, Kangjie and
+               Liu, Yan and Wang, Wenhai and Ji, Shouling},
+  title     = {Beyond Static Pattern Matching? Rethinking Automatic
+               Cryptographic {API} Misuse Detection in the Era of {LLMs}},
+  journal   = {Proceedings of the ACM on Software Engineering},
+  volume    = {2},
+  number    = {ISSTA},
+  articleno = {ISSTA006},
+  numpages  = {24},
+  year      = {2025},
+  month     = jul,
+  doi       = {10.1145/3728875},
+}
+
+% [VERIFIED] Read in full. Footnote 1 states the PyCryptoBench GitHub link
+% "will be provided upon acceptance"; it was accepted and no link exists.
+@article{frantz2024pycryptobench,
+  author  = {Frantz, Miles and Xiao, Ya and Pias, Tanmoy Sarkar and
+             Meng, Na and Yao, Danfeng},
+  title   = {Methods and Benchmark for Detecting Cryptographic {API} Misuses
+             in {Python}},
+  journal = {IEEE Transactions on Software Engineering},
+  year    = {2024},
+  doi     = {10.1109/TSE.2024.3377182},
+}
+
+% [UNVERIFIED] Author initials, exact title and page range need checking.
+@inproceedings{cho2025cryptbara,
+  author    = {Cho, {\TODO{initials}} and Yu, {\TODO{initials}} and
+               Woo, {\TODO{initials}}},
+  title     = {{CRYPTBARA}: Dependency-Guided Detection of {Python}
+               Cryptographic {API} Misuses},
+  booktitle = {Proceedings of the 40th IEEE/ACM International Conference on
+               Automated Software Engineering (ASE)},
+  pages     = {1578--1590},
+  year      = {2025},
+  note      = {Reports 95.43\% F1 on PyCryptoBench using GPT-4o-mini with
+               static dependency facts, chain-of-thought prompting and
+               5$\times$ voting. VERIFY against the primary source},
+}
+
+% ------------------------------------------------------- LLMs and cryptanalysis
+
+% [UNVERIFIED] arXiv identifier is right; confirm authors, title and any
+% published venue.
+@misc{arxiv2505.24621,
+  title        = {Benchmarking Large Language Models for Cryptanalysis},
+  author       = {\TODO{authors}},
+  year         = {2025},
+  eprint       = {2505.24621},
+  archivePrefix= {arXiv},
+  note         = {4{,}509 ciphertext/plaintext pairs over nine algorithms and
+                  seven models; near-perfect on Caesar, approximately zero on
+                  AES and RSA. VERIFY},
+}
+
+% [UNVERIFIED] Published in IACR Communications in Cryptology; confirm volume,
+% issue and pagination.
+@article{gerault2024survey,
+  author  = {G{\'e}rault, David and Hambitzer, Anna and Huppert, Moritz and
+             Picek, Stjepan},
+  title   = {Survey: Six Years of Neural Differential Cryptanalysis},
+  journal = {IACR Communications in Cryptology},
+  year    = {2024},
+  note    = {ePrint 2024/1300. Classifies 238 publications following Gohr.
+             VERIFY volume and pages},
+}
+
+% [UNVERIFIED] Standard reference; confirm pagination and LNCS volume.
+@inproceedings{gohr2019improving,
+  author    = {Gohr, Aron},
+  title     = {Improving Attacks on Round-Reduced {Speck32/64} Using Deep
+               Learning},
+  booktitle = {Advances in Cryptology -- CRYPTO 2019},
+  year      = {2019},
+  note      = {VERIFY pages and volume},
+}
+
+% ------------------------------------------------------------ identity systems
+
+% [UNVERIFIED] Widely cited as the origin of the morphed-passport attack;
+% confirm venue, year and pagination.
+@inproceedings{ferrara2014magic,
+  author    = {Ferrara, Matteo and Franco, Annalisa and Maltoni, Davide},
+  title     = {The Magic Passport},
+  booktitle = {IEEE International Joint Conference on Biometrics (IJCB)},
+  year      = {2014},
+  note      = {VERIFY venue, year and pages},
+}
+
+% [UNVERIFIED] arXiv identifier is right; confirm authors and title.
+@misc{arxiv2512.10653,
+  title        = {Virtual Camera Detection: Catching Video Injection Attacks
+                  in Remote Biometric Systems},
+  author       = {\TODO{authors}},
+  year         = {2025},
+  eprint       = {2512.10653},
+  archivePrefix= {arXiv},
+  note         = {VERIFY},
+}
+
+% [UNVERIFIED] Cited for the scope boundary: ISO/IEC 30107-3 covers
+% presentation attacks, not injection. Confirm the current edition and year.
+@misc{iso30107-3,
+  author       = {{ISO/IEC}},
+  title        = {{ISO/IEC} 30107-3: Information technology --- Biometric
+                  presentation attack detection --- Part 3: Testing and
+                  reporting},
+  year         = {\TODO{edition year}},
+  note         = {VERIFY current edition},
+}
+
+% ------------------------------------------------------------- quantization
+
+% [UNVERIFIED] Cited for evidence that quantization changes security-relevant
+% behaviour. Confirm authors and title.
+@misc{arxiv2512.08213,
+  title        = {Secure or Suspect? Investigating Package Hallucinations of
+                  Shell Commands in Original and Quantized {LLMs}},
+  author       = {\TODO{authors}},
+  year         = {2025},
+  eprint       = {2512.08213},
+  archivePrefix= {arXiv},
+  note         = {Reports a 7B model's hallucination rate rising from 12.89\%
+                  to 19.58\% under 4-bit quantization. VERIFY},
+}
+
+% --------------------------------------------------------------- to be added
+
+% Needed for sections 02 and 08, not yet gathered:
+%   - vacuity detection in model checking
+%   - specification validation / specification mining
+%   - proof engineering surveys
+%   - mutation testing foundations (DeMillo, Offutt, Jia & Harman)
+%   - verified cryptography: HACL*, Fiat-Crypto, EverCrypt, Jasmin

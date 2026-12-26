@@ -1,0 +1,130 @@
+%% Auditing the Specification Gap
+%%
+%% Template: acmart / sigconf. Chosen because the two papers this work builds
+%% on are ACM venues (ISSTA 2025, ASE 2025), and ISSTA/ASE/FSE/ICSE/TOSEM all
+%% use acmart -- so the likely submission targets need no reformatting.
+%%
+%% Switching venue later is mostly a preamble change, provided the section
+%% files stay free of class-specific markup:
+%%   IACR Communications in Cryptology -> \documentclass{iacrcc}
+%%   USENIX Security                   -> \documentclass[letterpaper,twocolumn,10pt]{article} + usenix2019_v3.sty
+%%   IEEE S&P                          -> \documentclass[conference]{IEEEtran}
+%%
+%% "nonacm" suppresses the copyright block: correct for a preprint or arXiv.
+%% Remove it, and add the venue's rightsmanagement block, on acceptance.
+%% For double-blind submission add "anonymous" to the option list.
+
+\documentclass[sigconf,nonacm]{acmart}
+
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+
+%% Marks text that is not yet evidenced. Every one must be gone before
+%% submission. Set \todoon to false to check none are left in the PDF.
+\newif\iftodoon
+\todoontrue
+\newcommand{\TODO}[1]{\iftodoon{\textcolor{red}{\textbf{[TODO:} #1\textbf{]}}}\fi}
+
+%% Pinned corpus commit -- cite this, never "the latest version".
+\newcommand{\corpuscommit}{a9d52cd5}
+\newcommand{\corpusname}{\texttt{anthropics/crypto-notes}}
+
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  breaklines=true,
+  columns=fullflexible,
+  frame=single,
+  captionpos=b,
+}
+
+\begin{document}
+
+\title{Auditing the Specification Gap: What Is Accepted When a Proof Checker
+Cannot Decide}
+
+\author{Aleksandar Kirilov}
+\affiliation{%
+  \institution{Università degli Studi di Milano-Bicocca}
+  \city{Milan}
+  \country{Italy}}
+\email{aleksandar.krlv26@gmail.com}
+
+\begin{abstract}
+Formal verification establishes that an implementation satisfies a
+specification. It cannot establish that the specification is the intended one.
+This \emph{specification gap} is long acknowledged but rarely measured, because
+the artefacts needed to measure it are not usually published.
+
+We audit \corpusname{}, a machine-checked cryptography corpus of 223 notes and
+roughly 139{,}000 Lean files released in December 2026. The corpus mutates its
+own definitions to test whether a wrong specification would be noticed and,
+where nothing notices, publishes the case together with a written justification.
+We recover \textbf{868} such justifications and classify them.
+
+Our central question is not whether the corpus contains defects --- every
+recorded survivor carries a justification, and we identify none that does not.
+It is what \emph{kind} of argument is accepted when automated checking cannot
+decide, and how much of a verified surface rests on each kind. We find that
+\TODO{headline: ADMISSION share, from the frozen coding pass} of accepted
+justifications report that the checker could not decide rather than arguing that
+the mutation is harmless.
+
+We also report mutation survival over 137{,}847 code mutants, where survival
+varies by two orders of magnitude across mutation classes, and is highest in
+classes that remove memory barriers, wipes and fences --- precisely the
+machinery that constant-time cryptographic code depends on.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+<concept>
+<concept_id>10002978.10002986</concept_id>
+<concept_desc>Security and privacy~Formal methods and theory of security</concept_desc>
+<concept_significance>500</concept_significance>
+</concept>
+<concept>
+<concept_id>10011007.10011074.10011099</concept_id>
+<concept_desc>Software and its engineering~Software verification and validation</concept_desc>
+<concept_significance>300</concept_significance>
+</concept>
+</ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Security and privacy~Formal methods and theory of security}
+\ccsdesc[300]{Software and its engineering~Software verification and validation}
+
+\keywords{formal verification, specification gap, mutation testing,
+cryptographic implementations, Lean}
+
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-background}
+\input{sections/03-corpus}
+\input{sections/04-method}
+\input{sections/05-results}
+\input{sections/06-discussion}
+\input{sections/07-threats}
+\input{sections/08-related}
+\input{sections/09-conclusion}
+
+\section*{Ethical considerations}
+This work analyses a publicly released artefact, dual-licensed MIT and CC0 by
+its authors, who state that it is shared to advance discussion of cryptography.
+No vulnerability is reported here and none was sought: the corpus is internally
+consistent by its own stated rule, and this paper makes no claim that any proof
+in it is incorrect. We analyse published records only and did not attempt to
+re-run the corpus's checks. The corpus is not redistributed; it is referenced by
+commit \corpuscommit{}.
+
+\section*{Data availability}
+All analysis code, intermediate data, the frozen codebook and the completed
+coding sheets are available at \TODO{repository URL on publication}. Every
+figure and table in this paper is generated directly from those files.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\end{document}

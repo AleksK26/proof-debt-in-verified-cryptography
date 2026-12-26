@@ -1,0 +1,38 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{The same shape in three places}
+The structure observed here is not confined to formal verification. In each of
+the following, a sound cryptographic mechanism certifies something that may
+already be wrong:
+
+\begin{itemize}
+  \item A machine-checked proof certifies a statement that may not be the
+        intended one --- the case studied here.
+  \item An ePassport carries a valid signature from the issuing state over a
+        facial image that may be a morph matching two people, because the
+        morph is injected before issuance~\cite{ferrara2014magic}.
+  \item Proposals to sign camera frames inside a trusted execution environment
+        attest a capture path that may itself be
+        compromised~\cite{arxiv2512.10653}.
+\end{itemize}
+
+In none of these is the cryptography broken. The failure is in what it was
+pointed at. We raise the parallel because it suggests where comparable
+measurement might be applied next, not because this paper provides evidence
+about identity systems.
+
+\subsection{What an admission means in practice}
+A justification that reports a proof limit is not a defect, and treating it as
+one would be a misreading. It is an honest record that a particular obligation
+was not discharged automatically. The question it raises is one of accounting:
+when a verified artefact is assessed, admissions and arguments are not
+equivalent evidence, and a reader who cannot distinguish them cannot calibrate
+their confidence.
+
+\TODO{develop once the measured proportion is in hand}
+
+\subsection{Implications for publishing verification artefacts}
+That this audit is possible at all is a consequence of a publication choice.
+\TODO{argue for survivor records as a norm, carefully --- the corpus is
+penalised for its own transparency if this is framed as criticism}

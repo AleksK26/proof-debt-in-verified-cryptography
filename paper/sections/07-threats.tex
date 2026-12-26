@@ -1,0 +1,35 @@
+\section{Threats to validity}
+\label{sec:threats}
+
+\paragraph{Construct validity.}
+We classify the \emph{stated} reason, which may be a summary of fuller
+reasoning held by the authors. Reasons are terse and frequently presuppose
+context an outside reader lacks. Our \textsc{unclassifiable} code and the
+reported $\kappa$ make this visible rather than concealing it.
+
+\paragraph{Internal validity.}
+Coding is interpretive. We mitigate with a codebook frozen and committed before
+coding, shape-level coding so identical text cannot receive different codes, an
+independent second coder, and per-axis agreement figures. We do not revise
+categories mid-pass; revision requires re-freezing and recoding.
+
+\paragraph{External validity.}
+This is a single corpus by a single group, using one proof assistant. The
+distribution of argument types is unlikely to generalise to other verification
+projects, and we do not claim it does. What may generalise is the method and the
+observation that admissions and arguments are routinely recorded together.
+
+\paragraph{Concentration.}
+One note supplies 44\% of justifications. Pooled figures are reported alongside
+per-note figures for this reason.
+
+\paragraph{Reproducibility.}
+The corpus records runs on a 48-core Xeon under Linux. We did not re-execute its
+checks and make no claim about their reproducibility; we analyse published
+records. Our own pipeline is standard-library Python and reproducible from the
+pinned commit.
+
+\paragraph{Corpus drift.}
+The corpus may be updated. All claims are pinned to commit \corpuscommit{}. Some
+records carry a \texttt{carried} field documenting that they predate a tooling
+change, which we preserve rather than normalise.

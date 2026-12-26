@@ -23,3 +23,10 @@ __pycache__/
 *.fls
 *.toc
 paper/main.pdf
+
+# Personal CV material and its tooling: never publish.
+# notes/cv/ above already covers these, but listed explicitly so an
+# accidental move back to the repo root is still ignored.
+notes/cv_review.md
+scripts/fix_cv.py
+scripts/edit_cv_projects.py

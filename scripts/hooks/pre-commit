@@ -1,0 +1,71 @@
+#!/bin/sh
+# Block personal or non-redistributable material from being committed.
+#
+# This repository is public. A CV review was caught in the initial commit once
+# and had to be purged from history with filter-branch before the first push.
+# Purging is cheap before a push and effectively impossible after one, so this
+# hook enforces the boundary mechanically instead of relying on anyone --
+# including a future session with no context -- remembering it.
+#
+# Bypass deliberately with:  git commit --no-verify
+# (Only do that if you are certain. It is the exact mistake this prevents.)
+
+blocked=""
+
+# Patterns that must never enter the published tree.
+#
+# NOTE: this list is split on whitespace, so a pattern may NOT contain a
+# literal space -- not even inside a bracket expression like [- ], which
+# silently breaks into two broken halves and makes grep error out. Use \s or a
+# character class without spaces instead.
+patterns='
+(^|/)cv[-_]?review
+(^|/)CV[-_.[:space:]]
+(^|/)cv/
+curricul
+[Rr]esume
+(^|/)fix_cv\.py$
+(^|/)edit_cv_projects\.py$
+data/raw/crypto-notes/
+data/raw/papers/
+\.docx$
+\.dotx$
+'
+
+staged=$(git diff --cached --name-only --diff-filter=ACMR)
+[ -z "$staged" ] && exit 0
+
+for pat in $patterns; do
+    [ -z "$pat" ] && continue
+    hits=$(printf '%s\n' "$staged" | grep -E "$pat")
+    if [ -n "$hits" ]; then
+        blocked="$blocked$hits
+"
+    fi
+done
+
+# Secrets: a crude net, but the cheap kind of mistake it catches is total.
+secrets=$(printf '%s\n' "$staged" | grep -iE '(^|/)(\.env|secrets?|credentials?|id_rsa|.*\.pem|.*\.key)($|\.)')
+[ -n "$secrets" ] && blocked="$blocked$secrets
+"
+
+if [ -n "$blocked" ]; then
+    echo ""
+    echo "=============================================================="
+    echo " COMMIT BLOCKED -- personal or non-redistributable files"
+    echo "=============================================================="
+    echo ""
+    printf '%s' "$blocked" | sort -u | sed 's/^/  /'
+    echo ""
+    echo " This repository is PUBLIC. These must not be published."
+    echo ""
+    echo " Personal material belongs in notes/cv/ (gitignored)."
+    echo " The corpus and source papers are not ours to redistribute;"
+    echo " the corpus is referenced by commit in PLAN.md."
+    echo ""
+    echo " Unstage with:  git restore --staged <file>"
+    echo ""
+    exit 1
+fi
+
+exit 0

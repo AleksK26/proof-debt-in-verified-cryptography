@@ -169,6 +169,18 @@ data/raw/crypto-notes/      the corpus (3.4 GB, gitignored, pinned by commit)
 data/raw/papers/            source papers (gitignored, not ours to redistribute)
 ```
 
+## After cloning: install the guard hook
+
+Git does not track `.git/hooks/`, so install the pre-commit guard once per clone:
+
+```bash
+cp scripts/hooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+```
+
+It refuses to commit personal material, the analysed corpus, source papers and
+likely secrets. This repository is public, and such files are cheap to exclude
+before a push and effectively impossible to remove after one.
+
 ## Reproducing
 
 ```bash

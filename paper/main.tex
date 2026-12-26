@@ -41,7 +41,7 @@
 
 \begin{document}
 
-\title{Auditing the Specification Gap: What Is Accepted When a Proof Checker
+\title{Proof Debt in Verified Cryptography: What Is Accepted When a Checker
 Cannot Decide}
 
 \author{Aleksandar Kirilov}
@@ -56,6 +56,13 @@ Formal verification establishes that an implementation satisfies a
 specification. It cannot establish that the specification is the intended one.
 This \emph{specification gap} is long acknowledged but rarely measured, because
 the artefacts needed to measure it are not usually published.
+
+We frame what accumulates at that boundary as \emph{proof debt}: obligations
+that automated checking did not discharge, recorded and deferred rather than
+resolved. The term is used in at least one verification
+project~\cite{adacovex2026ledger}, whose own ledger reports that most of its
+entries were solver step-limit timeouts rather than genuine gaps --- a pattern
+our results reproduce in a different prover.
 
 We audit \corpusname{}, a machine-checked cryptography corpus of 223 notes and
 roughly 139{,}000 Lean files released in December 2026. The corpus mutates its

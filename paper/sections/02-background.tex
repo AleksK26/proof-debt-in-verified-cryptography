@@ -12,6 +12,20 @@ something other than intended.
 \TODO{cite the canonical treatments: specification validation, vacuity
 detection in model checking, proof-engineering surveys}
 
+\subsection{Proof debt}
+We use \emph{proof debt} for the obligations that automated checking leaves
+undischarged: recorded, deferred, and carried forward much as technical debt is.
+The term appears in at least one verification project's
+ledger~\cite{adacovex2026ledger}, which tracks undischarged GNATprove
+obligations. That ledger's own summary is directly relevant here: the bulk of
+its entries were solver step-limit timeouts rather than genuine proof gaps, and
+raising the step budget discharged them.
+
+This matters for interpretation. A recorded admission that a checker could not
+decide is not evidence of a defect, and conflating the two would misread both
+that project and the corpus studied here. It is evidence about where automated
+assurance ended and human judgement began.
+
 \subsection{Mutation testing applied to specifications}
 Mutation testing evaluates a test suite by making small changes to a program
 and asking whether the suite notices. A surviving mutant indicates that the

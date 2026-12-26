@@ -1,4 +1,4 @@
-# Auditing the Specification Gap
+# Proof Debt in Verified Cryptography
 
 **What gets accepted when a proof checker cannot decide?**
 
@@ -35,6 +35,27 @@ written reason**.
 
 Those reasons are the research object. There are **868** of them, and nobody has
 read them.
+
+### Proof debt
+
+We call what accumulates there **proof debt**: obligations automated checking
+did not discharge, recorded and deferred rather than resolved. The term is used
+in at least one other verification project, whose
+[ledger](https://adacovex.readthedocs.io/en/latest/_sources/proof/16.1.0-ledger.md.txt)
+tracks undischarged GNATprove obligations — and reports that most of its entries
+were solver step-limit timeouts rather than genuine gaps. We find the same
+pattern in a different prover.
+
+The three epistemic codes in the codebook map onto it directly:
+
+| Code | As debt |
+|---|---|
+| `ARGUMENT` | discharged by reasoning |
+| `DEFLECTION` | paid by another mechanism |
+| `ADMISSION` | incurred and recorded |
+
+A recorded admission is **not** a defect. It is evidence about where automated
+assurance ended and human judgement began.
 
 ---
 
